@@ -6,9 +6,9 @@
 
 Hold **⌥⌘** and drag across the first two tiles of the three-column grid to give your active window the left two thirds of the screen. You can also open the panel from the menu bar. [Try it in your browser](https://grid.zpj.io/en/#demo-title).
 
-Grid 适用于 macOS 13 及以上，支持 Intel 和 Apple 芯片。官网提供四种语言，当前下载版 1.0.1 的界面为简体中文。请从 [grid.zpj.io 下载安装](https://grid.zpj.io/support.html#start)，替换前核实同名应用来源。
+Grid 1.1 支持 macOS 13 及以上版本，适用于 Intel 和 Apple 芯片。右键点菜单栏图标，可以选择简体中文、繁體中文、English 或日本語。内置窗口助手随 Grid 启动和退出。[免费下载安装](https://grid.zpj.io/support.html#start)，替换同名应用前请先核对来源。
 
-Grid supports Intel and Apple silicon Macs running macOS 13 or later. The website is available in four languages. The [current download](https://grid.zpj.io/en/support.html#start) (1.0.1) has a Simplified Chinese interface. Other apps share this name. Check the source before replacing a copy already on your Mac.
+Grid 1.1 runs on Intel and Apple silicon Macs with macOS 13 or later. Right-click the menu bar icon to choose English, Simplified Chinese, Traditional Chinese or Japanese. Its built-in window helper quits with Grid. [Download Grid for free](https://grid.zpj.io/en/support.html#start). Check the source before replacing another app named Grid.
 
 ## 反馈 / Feedback
 

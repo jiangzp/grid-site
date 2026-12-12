@@ -40,18 +40,19 @@
   </div>
 </header>
 <main id="main" class="container document">
-    <header><p class="eyebrow">Grid for Mac</p><h1>使用說明</h1><p class="intro">Grid 支援搭載 Apple 晶片或 Intel 處理器的 Mac，需要 macOS 13 或以上版本。Grid 1.0.1 僅提供簡體中文介面，以下操作說明保留了 App 裡的按鈕和選單名稱。</p>
+    <header><p class="eyebrow">Grid for Mac</p><h1>使用說明</h1><p class="intro">Grid 支援搭載 Apple 晶片或 Intel 處理器的 Mac，需使用 macOS 13 或以上版本。</p>
     <div class="contact"><p><a href="#feedback">回報問題或提出建議</a></p><a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a></div></header>
     <div class="prose">
       <section id="start">
         <h2>安裝 Grid</h2>
-        <p>下載速度太慢？也可以從 <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/c87553d920c0277694d06b1a95b02d161ea19d57/downloads/Grid-1.0.1-macOS.zip">GitHub 備用連結</a>下載相同的 ZIP 檔。</p>
+        <p>下載速度太慢？也可以從 <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/02b0673b3f21293be58ea2c429a13cb75662f060/downloads/Grid-1.1-macOS.zip">GitHub 備用連結</a>下載相同的 ZIP 檔。</p>
         <ol>
-          <li><a href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download>下載 Grid 1.0.1</a>（ZIP，1.6 MB）。如果瀏覽器沒有自動解壓縮，請按兩下 ZIP 檔。</li>
+          <li><a href="https://grid.zpj.io/downloads/Grid-1.1-macOS.zip" download>下載 Grid 1.1</a>（ZIP，1.8 MB）。如果瀏覽器沒有自動解壓縮，請按兩下 ZIP 檔。</li>
           <li>將 Grid 拖到「應用程式」檔案夾並打開。如果已有同名的 App，請先<a href="#update">確認來源</a>。</li>
-          <li>在 Grid 的「<span lang="zh-Hans">通用</span>」頁面按一下「<span lang="zh-Hans">前往授权…</span>」，依照系統提示允許 Grid 移動視窗。如果系統要求選取 App，只要勾選你想用 Grid 排列視窗的 App。</li>
+          <li>在「一般」中按一下「前往授權…」，依照系統提示允許 Grid 調整視窗。如果系統讓你選取 App，只要勾選你想用 Grid 排列視窗的 App。</li>
+          <li>看到綠色勾號和「已允許 Grid 調整視窗」就完成了。日後需要查看或更改權限，才需要用到「管理權限…」。</li>
         </ol>
-        <details><summary>核對 ZIP 檔的 SHA-256</summary><code>41219687a1b9547b48f44900f55ee60abfdce804658628e60a6e835a8c490c69</code></details>
+        <details><summary>核對 ZIP 檔的 SHA-256</summary><code>c478a22249380ee99ca516014bf9ed5fdd0eb39389c300f672a69e8292618eec</code></details>
         <p>沒看到提示，或授權後還是無法移動視窗？請<a href="#access">檢查視窗控制權限</a>。</p>
       </section>
       <section id="first-layout">
@@ -59,36 +60,38 @@
         <ol>
           <li>點選文稿視窗，按住 Option（⌥）和 Command（⌘）。在游標旁的 3 × 1 格線上，從左邊那格拖到中間那格。先放開滑鼠，再放開按鍵。文稿就會佔螢幕左側三分之二。</li>
           <li>點選筆記視窗，再次按住快速鍵，按一下同一組格線最右邊那格。</li>
-          <li>想回到原來的位置？選取視窗，打開面板，按一下右上角的「<span lang="zh-Hans">还原</span>」箭頭。每個視窗都要分別還原。</li>
+          <li>想回到原來的位置？選取視窗，打開面板，按一下右上角的「還原」箭頭。每個視窗都要分別還原。</li>
         </ol>
         <p>要排列三個視窗，在三欄格線中拖曳選取左邊兩欄，放入第一個視窗。依序選取另外兩個視窗，分別在 3 × 2 格線中按一下右上角和右下角。</p>
         <details id="shortcut"><summary>按住 ⌥⌘ 沒有反應？</summary>
-          <p>在選單列的格線圖示上按右鍵，「<span lang="zh-Hans">显示布局面板</span>」旁邊就是目前的快速鍵。要更改快速鍵，請前往「<span lang="zh-Hans">设置…</span>」 → 「<span lang="zh-Hans">通用</span>」。</p>
+          <p>在選單列的格線圖示上按右鍵，「顯示快捷面板」旁就是目前的快速鍵。若要更改，請到「設定…」裡的「一般」。</p>
           <p>如果你第一次打開 Grid 時，SwiftWave Align 也在執行，而且你還沒儲存過快速鍵，Grid 會改用 Control（⌃）和 Option（⌥），以免衝突。之後再打開 Grid，會沿用已儲存的快速鍵。</p>
         </details>
       </section>
       <section id="update">
-        <h2>如何更新到 1.0.1？</h2>
+        <h2>如何更新到 1.1？</h2>
         <p>其他開發者也有名為 Grid 的 App。請先確認舊版也來自 <strong>grid.zpj.io</strong>，再選擇「取代」。如果不確定來源，請先取消。</p>
-        <p>在選單列的格線圖示上按右鍵，選擇「<span lang="zh-Hans">退出 Grid</span>」以結束舊版。將新版拖到「應用程式」檔案夾，按一下「取代」，再打開 Grid。如果系統要求重新授權，請依照提示操作。</p>
-        <p>先前重新啟動 Grid 時，部分隱藏的自訂佈局可能消失，群組順序也可能改變。1.0.1 版（2026 年 12 月 12 日）已修正這個問題。先前遺失的佈局需要重新加入。</p>
+        <p>先儲存正在編輯的佈局，在選單列的格線圖示上按右鍵，選擇「結束 Grid」。把新版拖到「應用程式」檔案夾，選擇「取代」，再打開 Grid。若 macOS 提示需要授權，請依照畫面指示操作。</p>
+        <p>1.1 會保留原有的佈局和快速鍵。你可以切換語言，也可以選擇按一下圖示先打開面板還是選單。視窗助手已內建在 Grid 中，結束 Grid 時也會一併結束。</p>
       </section>
-      <section><h2>可以只用滑鼠操作嗎？</h2><p>依照預設，按一下選單列的格線圖示就能打開面板。你也可以在圖示上按右鍵，選擇「<span lang="zh-Hans">显示布局面板</span>」。</p></section>
-      <section><h2>如何還原視窗的位置和大小？</h2><p>點選視窗，打開面板，按一下右上角的「<span lang="zh-Hans">还原</span>」箭頭。視窗就會回到這一連串調整開始前的位置和大小。還原後，下次排列這個視窗時，Grid 會記下新的起點。結束 Grid 會清除還原記錄。</p></section>
-      <section><h2>面板上可以只留常用的佈局嗎？</h2><p>在選單列的 Grid 圖示上按右鍵，選擇「<span lang="zh-Hans">编辑布局…</span>」。選取一個位置，勾選或取消勾選「<span lang="zh-Hans">在快捷面板中显示</span>」。也可以按一下「<span lang="zh-Hans">添加网格…</span>」，指定需要的欄數和列數。按一下「<span lang="zh-Hans">保存布局</span>」，再打開面板就能使用。</p></section>
+      <section id="language"><h2>如何切換語言？</h2><p>在選單列的格線圖示上按右鍵，打開「語言 / Language」，選擇繁體中文、简体中文、English 或日本語。選「跟隨系統」就會使用 Mac 的語言。原有的佈局名稱會保留原樣。</p></section>
+      <section><h2>可以只用滑鼠操作嗎？</h2><p>依照預設，按一下選單列的格線圖示就能選位置。若想先看選單，在「一般」的「按一下選單列圖像」選擇「下拉式選單」。在圖示上按右鍵一定會打開選單，選「顯示快捷面板」就能選位置。</p></section>
+      <section><h2>如何還原視窗的位置和大小？</h2><p>點選視窗，打開面板，按一下右上角的「還原」箭頭。視窗就會回到這一連串調整開始前的位置和大小。還原後，下次排列這個視窗時，Grid 會記下新的起點。結束 Grid 會清除還原記錄。</p></section>
+      <section><h2>面板可以只留常用的佈局嗎？</h2><p>在選單列圖示上按右鍵，選擇「編輯佈局…」。選取一個位置，勾選或取消「顯示於快捷面板」。按一下「加入格線…」可以指定欄數和列數。按一下「儲存佈局」，再打開面板即可使用。</p></section>
       <section><h2>為什麼視窗放不進選取的區域？</h2><p>請先離開 macOS 全螢幕模式。有些 App 會限制視窗的最小尺寸，或固定視窗大小。試著選取更大的區域，例如從四分之一改成一半。</p></section>
       <section id="access">
         <h2>如何授予或撤銷權限？</h2>
-        <p>前往 Grid 的「<span lang="zh-Hans">通用</span>」頁面，按一下「<span lang="zh-Hans">前往授权…</span>」，再到「系統設定」開啟 Grid 的權限。設定項目的名稱會因 macOS 版本而異。</p>
+        <p>若尚未授權，請在「一般」中按一下「前往授權…」。設定項目的名稱會因 macOS 版本而異。</p>
         <ul>
           <li>如果系統讓你個別選取 App（System &amp; App Protection Override），請只選取需要 Grid 排列視窗的 App。<a href="https://support.apple.com/en-us/149699">查看 Apple 的權限說明（英文）</a>。</li>
           <li>在 macOS 27.2，請前往「隱私權與安全性」→「裝置控制和資料取用」。在較早的版本中，請到「隱私權與安全性」裡找「輔助使用」。</li>
         </ul>
         <details id="access-help">
           <summary>已開啟權限，視窗還是不能移動？</summary>
+          <p>已開啟權限，Grid 卻仍要求授權？先切回「一般」。如果看到「暫時無法調整視窗」，按一下「重新檢查」。若提示仍在，請確認執行中的 Grid 是從本站下載並放在「應用程式」的版本，再結束並重新打開。</p>
           <ol>
             <li><strong>只有一個 App 受影響。</strong>請先離開全螢幕模式，試著用滑鼠拖曳視窗。如果系統允許個別選取 App，請確認已勾選這個 App。視窗可能有最小尺寸限制，試試選取更大的區域。</li>
-            <li><strong>所有 App 都受影響。</strong>點選一般視窗，從選單列打開 Grid，選擇「<span lang="zh-Hans">左半屏</span>」。如果視窗移到了螢幕左半部，請<a href="#shortcut">檢查快速鍵</a>。若 Grid 仍要求授權，請確認你執行的是從本站下載並放在「應用程式」檔案夾的 Grid。結束後重新打開，再檢查權限。請勿授權給來源不明的同名 App。</li>
+            <li><strong>所有 App 都受影響。</strong>點選一個能手動調整大小的視窗，從選單列打開面板，選「左半部」。如果視窗移動了，請<a href="#shortcut">檢查快速鍵</a>。請勿授權給來源不明的同名 App。</li>
           </ol>
           <p><a href="#feedback">告訴我們你在哪一步遇到問題</a>。請附上 macOS 版本、Grid 版本和下載來源，請勿附上視窗標題或含有私人資訊的截圖。</p>
         </details>

@@ -40,18 +40,19 @@
   </div>
 </header>
 <main id="main" class="container document">
-    <header><p class="eyebrow">Grid for Mac</p><h1>Support</h1><p class="intro">Grid runs on Apple silicon and Intel Macs with macOS 13 or later. The app interface is in Simplified Chinese.</p>
+    <header><p class="eyebrow">Grid for Mac</p><h1>Support</h1><p class="intro">Grid runs on Apple silicon and Intel Macs with macOS 13 or later.</p>
     <div class="contact"><p><a href="#feedback">Report a problem or suggest a feature</a></p><a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a></div></header>
     <div class="prose">
       <section id="start">
         <h2>Install Grid</h2>
-        <p>Slow download? Get the same ZIP from the <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/c87553d920c0277694d06b1a95b02d161ea19d57/downloads/Grid-1.0.1-macOS.zip">GitHub mirror</a>.</p>
+        <p>Slow download? Get the same ZIP from the <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/02b0673b3f21293be58ea2c429a13cb75662f060/downloads/Grid-1.1-macOS.zip">GitHub mirror</a>.</p>
         <ol>
-          <li><a href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download>Download Grid 1.0.1</a> (ZIP, 1.6 MB). If your browser hasn’t unzipped the file, double-click it.</li>
+          <li><a href="https://grid.zpj.io/downloads/Grid-1.1-macOS.zip" download>Download Grid 1.1</a> (ZIP, 1.8 MB). If your browser hasn’t unzipped the file, double-click it.</li>
           <li>Drag Grid into Applications and open it. If a Grid app already exists, <a href="#update">check its source first</a>.</li>
-          <li>In Grid’s 通用 (General) tab, click 前往授权… (Grant Access). Follow the prompts to let Grid move windows. If you see Choose Apps, select only the apps whose windows you want Grid to arrange.</li>
+          <li>In General, click Allow access… and follow the prompts. If you can choose apps, select only those whose windows you want Grid to arrange.</li>
+          <li>Look for the green check beside “Grid can arrange windows”. Use Manage access… only if you want to review or change your permissions.</li>
         </ol>
-        <details><summary>Check the ZIP’s SHA-256</summary><code>41219687a1b9547b48f44900f55ee60abfdce804658628e60a6e835a8c490c69</code></details>
+        <details><summary>Check the ZIP’s SHA-256</summary><code>c478a22249380ee99ca516014bf9ed5fdd0eb39389c300f672a69e8292618eec</code></details>
         <p>No prompt, or still unable to move windows? <a href="#access">Check window control access</a>.</p>
       </section>
       <section id="first-layout">
@@ -59,36 +60,38 @@
         <ol>
           <li>Click your draft. Hold Option (⌥) and Command (⌘) and drag from the first tile to the middle tile of the 3 × 1 grid. Release the mouse, then the keys. Your draft now fills the left two thirds.</li>
           <li>Click your notes window. Hold the keys again and click the rightmost tile in the same grid.</li>
-          <li>To undo a move, select the window, open the palette and click the Restore arrow at the top right. Restore each window separately.</li>
+          <li>To undo a move, select the window, open the panel and click the Restore arrow at the top right. Restore each window separately.</li>
         </ol>
         <p>For three windows, drag across the two left tiles in the three-column grid. Select the other windows in turn and click the top right and bottom right tiles of the 3 × 2 grid.</p>
         <details id="shortcut"><summary>Nothing happens when you hold ⌥⌘?</summary>
-          <p>Right-click the grid icon in the menu bar. Your current shortcut appears next to 显示布局面板 (Show Layout Palette). Change it in 设置… (Settings) → 通用 (General).</p>
+          <p>Right-click the grid in the menu bar. Your shortcut appears next to Show Layout Panel. To change it, choose Settings… and open General.</p>
           <p>If SwiftWave Align was running when you first opened Grid and you had no saved shortcut, Grid chose Control (⌃) and Option (⌥) to avoid a conflict. Grid keeps your saved shortcut between sessions.</p>
         </details>
       </section>
       <section id="update">
-        <h2>How do I update to 1.0.1?</h2>
+        <h2>How do I update to 1.1?</h2>
         <p>Only replace an app you downloaded from <strong>grid.zpj.io</strong>. Other developers also make apps named Grid. If you’re unsure, cancel the replacement.</p>
-        <p>Right-click the grid icon in the menu bar and quit the old version. Drag the new app into Applications, choose Replace and reopen Grid. Grant access again if prompted.</p>
-        <p>Version 1.0.1 (December 12, 2026) fixes an issue that could remove some hidden custom layouts and reorder groups after a restart. You’ll need to recreate any layouts already lost.</p>
+        <p>Save any layout edits. Right-click the grid in the menu bar and choose Quit Grid. Drag the new copy to Applications, replace the old one, then reopen Grid. Confirm access if macOS asks.</p>
+        <p>Grid 1.1 keeps your layouts and shortcut. You can switch languages and choose what a click on the menu bar icon opens. The window helper comes with Grid and quits when Grid does.</p>
       </section>
-      <section><h2>Can I use just the mouse?</h2><p>By default, click the grid icon in the menu bar to open the palette. You can also right-click it and choose 显示布局面板 (Show Layout Palette).</p></section>
-      <section><h2>How do I put a window back?</h2><p>With that window active, open the palette and click the Restore arrow at the top right. Grid returns the window to its size and position at the start of this sequence of moves. After a restore, Grid remembers a new starting position the next time you arrange that window. Quitting Grid clears the history.</p></section>
-      <section><h2>Can I choose which layouts appear?</h2><p>Right-click the menu bar icon and choose 编辑布局… (Edit Layouts). Choose a position to show or hide it in the palette, or add a grid with the rows and columns you need. Click 保存布局 (Save Layouts), then reopen the palette.</p></section>
+      <section id="language"><h2>How do I switch languages?</h2><p>Right-click the grid in the menu bar and open Language. Choose English, 简体中文, 繁體中文 or 日本語. Choose System Default to follow your Mac. Your saved layout names stay as they are.</p></section>
+      <section><h2>Can I use just the mouse?</h2><p>Click the grid in the menu bar to pick a position. To see the menu first, open General and select Menu under “Click the menu bar icon to open”. Right-clicking always opens the menu. Choose Show Layout Panel to place a window.</p></section>
+      <section><h2>How do I put a window back?</h2><p>With that window active, open the panel and click the Restore arrow at the top right. Grid returns the window to its size and position at the start of this sequence of moves. After a restore, Grid remembers a new starting position the next time you arrange that window. Quitting Grid clears the history.</p></section>
+      <section><h2>Can I choose which layouts appear?</h2><p>Right-click the menu bar icon and choose “Edit Layouts…” to select a position. Turn Show in Panel on or off, or click “Add Grid…” to set the rows and columns. Click Save Layouts and reopen the panel.</p></section>
       <section><h2>Why won’t a window fit?</h2><p>Leave macOS full-screen mode first. Some apps require a minimum size or use fixed-size windows. Try a larger area, such as a half instead of a quarter.</p></section>
       <section id="access">
         <h2>How do I grant or revoke access?</h2>
-        <p>In Grid’s 通用 (General) tab, click 前往授权… (Grant Access). Turn on Grid in System Settings. The name of this setting varies by macOS version.</p>
+        <p>Open General and click “Allow access…” if Grid needs permission. The name of the setting varies by macOS version.</p>
         <ul>
           <li>If you see System &amp; App Protection Override, choose only the apps whose windows you want Grid to arrange. <a href="https://support.apple.com/en-us/149699">Read Apple’s guide to access levels</a>.</li>
           <li>On macOS 27.2, look under Privacy &amp; Security → Device Control and Data Access. On earlier versions, look for Accessibility under Privacy &amp; Security.</li>
         </ul>
         <details id="access-help">
           <summary>Access is on but windows still won’t move?</summary>
+          <p>Already turned access on? Switch back to General. If you see “Window control is unavailable”, click Check again. If the prompt persists, confirm the copy in Applications came from this site, then quit and reopen it.</p>
           <ol>
             <li><strong>Only one app is affected.</strong> Exit full screen and try dragging the window yourself. If macOS lets you choose apps, check that Grid has access to this app. Try a larger area in case the window has a minimum size.</li>
-            <li><strong>All apps are affected.</strong> Select a regular window, open Grid from the menu bar and choose 左半屏 (Left Half). If it moves, <a href="#shortcut">check your shortcut</a>. If Grid still asks for access, verify that you’re running the copy from this site in Applications. Quit and reopen it, then check access again. Verify the source of any app named Grid before granting access.</li>
+            <li><strong>No windows move.</strong> Select a resizable window, open the panel from the menu bar and choose Left Half. If it moves, <a href="#shortcut">check your shortcut</a>. Check the source of any app named Grid before granting access.</li>
           </ol>
           <p><a href="#feedback">Tell us where you got stuck</a>. Include your macOS version, Grid version and download source. Leave out window titles and private screenshots.</p>
         </details>

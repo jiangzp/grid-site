@@ -40,18 +40,19 @@
   </div>
 </header>
 <main id="main" class="container document">
-    <header><p class="eyebrow">Grid for Mac</p><h1>使用帮助</h1><p class="intro">Grid 适用于搭载 Apple 芯片或 Intel 处理器的 Mac，需要 macOS 13 或更高版本。</p>
+    <header><p class="eyebrow">Grid for Mac</p><h1>使用帮助</h1><p class="intro">Grid 支持搭载 Apple 芯片或 Intel 处理器的 Mac，需要 macOS 13 或更高版本。</p>
     <div class="contact"><p><a href="#feedback">报告问题或提建议</a></p><a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a></div></header>
     <div class="prose">
       <section id="start">
         <h2>安装 Grid</h2>
-        <p>下载慢？可从 <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/c87553d920c0277694d06b1a95b02d161ea19d57/downloads/Grid-1.0.1-macOS.zip">GitHub 备用地址下载</a>。</p>
+        <p>下载慢？可从 <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/02b0673b3f21293be58ea2c429a13cb75662f060/downloads/Grid-1.1-macOS.zip">GitHub 备用地址下载</a>。</p>
         <ol>
-          <li><a href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download>下载 Grid 1.0.1</a>（ZIP，1.6 MB）。如果下载后仍是压缩包，双击解压。</li>
+          <li><a href="https://grid.zpj.io/downloads/Grid-1.1-macOS.zip" download>下载 Grid 1.1</a>（ZIP，1.8 MB）。如果下载后仍是压缩包，双击解压。</li>
           <li>把 Grid 拖到「应用程序」里并打开。若提示同名应用已存在，先<a href="#update">确认来源</a>。</li>
-          <li>在 Grid 的「通用」里点「前往授权…」，按系统提示允许 Grid 移动窗口。若提示「选取 App」，只选需要 Grid 整理窗口的应用。</li>
+          <li>在「通用」里点「前往授权…」，按系统提示允许 Grid 调整窗口。若能选取应用，只勾选需要整理窗口的应用。</li>
+          <li>看到绿色对勾和「已允许 Grid 调整窗口」就完成了。「管理权限…」供以后查看或更改权限。</li>
         </ol>
-        <details><summary>核对安装包的 SHA-256</summary><code>41219687a1b9547b48f44900f55ee60abfdce804658628e60a6e835a8c490c69</code></details>
+        <details><summary>核对安装包的 SHA-256</summary><code>c478a22249380ee99ca516014bf9ed5fdd0eb39389c300f672a69e8292618eec</code></details>
         <p>没有看到提示，或已授权仍不能移动？<a href="#access">检查窗口控制权限</a>。</p>
       </section>
       <section id="first-layout">
@@ -63,32 +64,34 @@
         </ol>
         <p>要摆三扇窗，先选中第一扇窗，在三列网格里拖过左边两格。再分别选中另外两扇窗，在 3 × 2 网格里点右上、右下。</p>
         <details id="shortcut"><summary>按住 ⌥⌘ 没有反应？</summary>
-          <p>右键点菜单栏的网格图标，「显示布局面板」旁边就是实际快捷键。在「设置… → 通用」可以更改。</p>
+          <p>右键点菜单栏的网格图标，「显示快捷面板」旁就是当前快捷键。要更改，打开「设置…」里的「通用」。</p>
           <p>如果第一次打开 Grid 时 SwiftWave Align 也在运行，且还没有保存过快捷键，Grid 会选用 ⌃ Control 和 ⌥ Option 来避免冲突。以后仍沿用已保存的组合。</p>
         </details>
       </section>
       <section id="update">
-        <h2>怎么升级到 1.0.1？</h2>
+        <h2>怎样升级到 1.1？</h2>
         <p>只有旧版也来自 <strong>grid.zpj.io</strong> 才选「替换」。其他开发者也有名为 Grid 的应用。来源不确定时，请先取消替换。</p>
-        <p>右键点菜单栏的网格图标，退出旧版。把新版拖到「应用程序」并替换，再打开它。如需重新授权，按系统提示操作。</p>
-        <p>1.0.1（2026 年 12 月 12 日）修复了重启后部分自定义隐藏布局消失、分组顺序改变的问题。已经丢失的布局需要重新添加。</p>
+        <p>先保存正在编辑的布局，右键点菜单栏的网格图标，选「退出 Grid」。把新版拖到「应用程序」并替换旧版，再打开 Grid。按 macOS 的提示确认权限。</p>
+        <p>1.1 保留已有布局和快捷键。可以切换语言，也可以选择单击图标先打开面板还是菜单。调整窗口的助手已经装在 Grid 里，随 Grid 一起退出。</p>
       </section>
-      <section><h2>怎么只用鼠标操作？</h2><p>默认情况下，点菜单栏的网格图标就能打开面板。右键点图标可以打开菜单，再选「显示布局面板」。</p></section>
-      <section><h2>怎么撤销刚才的移动？</h2><p>在这个窗口仍处于前台时打开布局面板，点右上角的「还原」箭头。窗口会回到这一轮布局开始前的位置和大小。还原后，下次排这个窗口时，Grid 会记下新的起点。退出 Grid 会清除还原记录。</p></section>
-      <section><h2>能只留下自己常用的布局吗？</h2><p>在菜单栏右键点 Grid，选择「编辑布局…」。选择某个位置，可以切换「在快捷面板中显示」。点「添加网格…」可以加入新的行列组合。点「保存布局」，再打开面板就能使用。</p></section>
+      <section id="language"><h2>怎样切换语言？</h2><p>右键点菜单栏的网格图标，打开「语言 / Language」，选择简体中文、繁體中文、English 或日本語。选「跟随系统」可以随 Mac 切换。不会改动已有的布局名称。</p></section>
+      <section><h2>只用鼠标怎么操作？</h2><p>默认点一下菜单栏的网格图标就能选位置。想先看菜单，可以在「通用」的「单击菜单栏图标」中选「下拉菜单」。右击图标始终打开菜单，点「显示快捷面板」即可选位置。</p></section>
+      <section><h2>怎么撤销刚才的移动？</h2><p>在这个窗口仍处于前台时打开快捷面板，点右上角的「还原」箭头。窗口会回到这一轮布局开始前的位置和大小。还原后，下次排这个窗口时，Grid 会记下新的起点。退出 Grid 会清除还原记录。</p></section>
+      <section><h2>能只留下常用的布局吗？</h2><p>右键点菜单栏图标，选「编辑布局…」。选中一个位置，勾选或取消「在快捷面板中显示」。点「添加网格…」可以指定行列数。点「保存布局」，再打开面板就能使用。</p></section>
       <section><h2>为什么某个窗口放不进选区？</h2><p>先退出 macOS 全屏模式。部分应用会规定最小尺寸，或者固定窗口大小。可以试试更大的区域，例如把四分屏换成半屏。</p></section>
       <section id="access">
         <h2>怎么设置或撤销授权？</h2>
-        <p>在 Grid 的「通用」里点「前往授权…」，在系统设置里开启 Grid。不同版本的 macOS 使用不同的名称。</p>
+        <p>尚未允许时，在「通用」里点「前往授权…」。系统里的权限名称随 macOS 版本而不同。</p>
         <ul>
           <li>看到「系统与 App 保护覆盖」时，按提示只选需要 Grid 整理窗口的应用。<a href="https://support.apple.com/zh-cn/149699">查看 Apple 对权限范围的说明</a></li>
           <li>在 macOS 27.2 上，前往「隐私与安全 → 设备控制和数据访问」。更早的版本可在「隐私与安全性」里找「辅助功能」。</li>
         </ul>
         <details id="access-help">
           <summary>已经开启，窗口还是不动？</summary>
+          <p>系统已经开启，Grid 还在提示？先切回「通用」。如果看到「暂时无法调整窗口」，点一次「重新检查」。请先核实正在运行的 Grid 来自本站且放在「应用程序」里，再考虑退出重开。</p>
           <ol>
             <li><strong>只有一个应用受影响。</strong>退出全屏，试试用鼠标拖动窗口。若系统允许选择应用，检查是否选中了这个应用。如窗口太大，试着换个更大的区域。</li>
-            <li><strong>所有应用都受影响。</strong>点一个普通窗口，从菜单栏打开 Grid，选「左半屏」。能移动就<a href="#shortcut">检查快捷键</a>。仍提示授权时，确认运行的是从本站下载并放在「应用程序」里的 Grid。退出再打开它，重新检查权限。不要给来源不明的同名应用授权。</li>
+            <li><strong>所有应用都受影响。</strong>选一个能手动调整大小的普通窗口，从菜单栏打开面板，点「左半屏」。若能移动，请<a href="#shortcut">检查快捷键</a>。未确认来源时，不要给同名应用授权。</li>
           </ol>
           <p><a href="#feedback">告诉我们卡在哪一步</a>。请写明 macOS 版本、Grid 版本和下载来源，无需提供窗口标题或私人截图。</p>
         </details>
