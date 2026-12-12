@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grid · Mac 窗口布局工具</title>
+  <meta name="description" content="在鼠标旁点选半屏、三分屏或自定义区域，Grid 会移动并缩放当前 Mac 窗口。此处可以直接试分屏。">
+  <meta name="theme-color" content="#f9faf7">
+  <link rel="canonical" href="https://grid.zpj.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://grid.zpj.io/">
+  <link rel="alternate" hreflang="en" href="https://grid.zpj.io/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Grid · Mac 窗口布局工具">
+  <meta property="og:description" content="在鼠标旁点选半屏、三分屏或自定义区域，Grid 会移动并缩放当前 Mac 窗口。此处可以直接试分屏。">
+  <meta property="og:url" content="https://grid.zpj.io/">
+  <meta property="og:image" content="https://grid.zpj.io/assets/palette.png">
+  <link rel="icon" href="assets/grid.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="./" aria-label="Grid 首页"><img src="assets/grid.png" alt="" width="40" height="40">Grid</a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="support.html">使用帮助</a>
+      <a class="lang" href="en/./" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container">
+  <section class="hero" aria-labelledby="headline">
+    <div class="hero-copy">
+      <p class="eyebrow">Mac 窗口布局工具 · macOS 13+</p>
+      <h1 id="headline">点一下，<br>窗口就到位。</h1>
+      <p class="lede">按住 <kbd aria-label="Option 和 Command">⌥⌘</kbd>，在鼠标旁选一格。当前窗口就会移过去，给手边的其他工作腾出空间。</p>
+      <div class="actions"><a class="action" href="support.html#start">查看使用指南 <span aria-hidden="true">↗</span></a><span class="availability">下载尚未开放</span></div>
+    </div>
+    <figure class="demo" aria-labelledby="demo-title">
+      <figcaption id="demo-title">选一个位置，试试分屏</figcaption>
+      <div class="desktop" role="img" aria-label="网页分屏演示，在示例桌面移动一张山湖照片。">
+        <div class="demo-window"><div class="window-title"><div class="traffic" aria-hidden="true"><i></i><i></i><i></i></div><span>山间湖泊.jpg</span></div><img src="assets/alpine-lake.jpg" width="960" height="600" alt=""></div>
+      </div>
+      <div class="controls" role="group" aria-label="试选窗口位置">
+            <button type="button" data-position="left" aria-pressed="false" data-result="照片窗口已移到左半屏。"><span aria-hidden="true" class="layout-icon left"></span>左半屏</button>
+            <button type="button" data-position="right" aria-pressed="false" data-result="照片窗口已移到屏幕右侧三分之一。"><span aria-hidden="true" class="layout-icon right"></span>右侧 ⅓</button>
+            <button type="button" data-position="fill" aria-pressed="false" data-result="照片窗口已铺满演示桌面。"><span aria-hidden="true" class="layout-icon fill"></span>最大化</button>
+      </div>
+      <p role="status" class="sr-only"></p>
+    </figure>
+  </section>
+  <section class="features" aria-labelledby="how">
+    <h2 id="how">在 Mac 上怎么用</h2>
+    <div class="feature-grid">
+      <article class="feature"><h3>指向哪里，就预览哪里</h3>
+        <p>按住快捷键，指向面板里的左半屏，桌面上就会出现蓝框。点一下确认，或松开快捷键取消。</p>
+        <a class="shot" href="assets/palette.png" aria-label="查看快捷面板原图"><img src="assets/palette.png" loading="lazy" width="924" height="578" alt="Grid 的原生快捷面板，访达窗口选中左半屏，旁边还有四分屏和六分屏。" /></a>
+      </article>
+      <article class="feature"><h3>把常用的分法留下来</h3>
+        <p>写作时想给文稿多留一点位置？在编辑器里框出左边两列，存成「写作区」。下次调出面板，点它就能用。</p>
+        <a class="shot editor" href="assets/editor.png" aria-label="查看布局编辑器原图"><img src="assets/editor.png" loading="lazy" width="1772" height="1452" alt="Grid 布局编辑器里，「写作区」覆盖左侧两列，占屏幕宽度的三分之二。" /></a>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p class="credits">Grid · 蒋志平</p>
+    <nav class="footer-nav" aria-label="页脚">
+      <a href="support.html">使用帮助</a><a href="privacy.html">隐私政策</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
