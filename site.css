@@ -44,7 +44,8 @@ kbd { font: 630 1.1em/1 -apple-system, BlinkMacSystemFont, sans-serif; white-spa
 .action { display: inline-flex; align-items: center; justify-content: center; gap: 11px; background: var(--ink); border: 1px solid transparent; border-radius: 8px; color: white; text-decoration: none; padding: 12px 19px; min-height: 45px; font-size: 15px; font-weight: 580; line-height: 1.4; }
 .action:hover { background: #254d60; color: white; }
 .actions { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; margin-top: 1.8rem; }
-.availability, .interface-language { font-size: 14px; color: var(--muted); }
+.guide-link, .interface-language { font-size: 14px; color: var(--muted); }
+.guide-link { padding-block: 12px; }
 .interface-language { margin-top: .8rem; line-height: 1.5; }
 .demo { min-width: 0; scroll-margin-block: 12px; padding: clamp(16px,2.1vw,32px); background: var(--desk); border-radius: clamp(16px,1.65vw,26px); color: #e9f7f4; box-shadow: 0 17px 32px -27px #13354e99; }
 .demo figcaption { display: flex; align-items: center; gap: .65em; font-weight: 630; font-size: clamp(15px,1.35vw,19px); line-height: 1.3; }
