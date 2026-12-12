@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mac 怎么分屏放三个窗口？左边大，右边上下排 · Grid</title>
+  <meta name="description" content="用 Grid 默认的三列两行网格，给文稿留出左边三分之二，把照片和笔记摆到右上角和右下角。用示意图逐步查看怎么拖、点哪里、如何还原。">
+  <meta name="theme-color" content="#f9faf7">
+  <link rel="canonical" href="https://grid.zpj.io/mac-three-windows.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://grid.zpj.io/mac-three-windows.html">
+  <link rel="alternate" hreflang="en" href="https://grid.zpj.io/en/mac-three-windows.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mac 怎么分屏放三个窗口？左边大，右边上下排 · Grid">
+  <meta property="og:description" content="用 Grid 默认的三列两行网格，给文稿留出左边三分之二，把照片和笔记摆到右上角和右下角。用示意图逐步查看怎么拖、点哪里、如何还原。">
+  <meta property="og:url" content="https://grid.zpj.io/mac-three-windows.html">
+  <meta property="og:image" content="https://grid.zpj.io/assets/palette.png">
+  <link rel="icon" href="assets/grid.png" type="image/png">
+  <link rel="stylesheet" href="site.css?v=101">
+  <link rel="stylesheet" href="guide.css?v=1">
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="./" aria-label="Grid 首页"><img src="assets/grid.png" alt="" width="40" height="40">Grid</a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="support.html">使用帮助</a>
+      <a class="lang" href="en/mac-three-windows.html" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container">
+  <article class="guide">
+    <header class="intro">
+      <p class="eyebrow">Grid 使用示例　/　3 × 2 网格</p>
+      <h1>Mac 上怎么摆三个窗口？</h1>
+      <p>文稿用左边三分之二，照片和笔记在右边上下排。用 Grid 默认的六格面板，逐扇选择窗口就能完成。</p>
+    </header>
+    <figure class="example">
+      <div class="scene" role="img" aria-label="布局示意。文稿占左边四格，照片占右上格，笔记占右下格。">
+        <div class="pane paper">
+          <div class="bar">旅行手记</div>
+          <div class="page">
+            <small>山野散记　·　九月</small>
+            <b>走到湖边</b>
+            <p>清早，山谷里还留着一层薄雾。沿着溪水走，树影尽头，湖面慢慢亮了起来。</p>
+            <div class="lines"></div>
+            <p class="quote">风停了，才看清水里的山。</p>
+          </div>
+        </div>
+        <div class="pane picture">
+          <div class="bar">山间湖泊.jpg</div>
+          <img src="assets/alpine-lake.jpg" alt="" width="960" height="600">
+        </div>
+        <div class="pane notes">
+          <div class="bar">笔记</div>
+          <div class="memo"><b>明天带上</b><span>地图</span><span>水壶</span><span>望远镜</span></div>
+        </div>
+      </div>
+      <figcaption>点选步骤，查看对应的窗口和格子。这里的示意图不会移动你的窗口。</figcaption>
+    </figure>
+    <fieldset class="steps">
+      <legend class="sr-only">选择步骤，查看对应的窗口</legend>
+      <label class="choice">
+        <input type="radio" id="part1" name="window" value="1" checked>
+        <span class="mini" aria-hidden="true"></span>
+        <span><strong>1. 文稿占左侧两列</strong><span>选中文稿，按住 ⌥⌘。在 3 × 2 网格里从左上格拖到中下格。先松鼠标，再松开按键。</span></span>
+      </label>
+      <label class="choice">
+        <input type="radio" id="part2" name="window" value="2">
+        <span class="mini" aria-hidden="true"></span>
+        <span><strong>2. 照片放右上角</strong><span>点一下照片窗口，再按住 ⌥⌘。在同一组网格里点右上格。</span></span>
+      </label>
+      <label class="choice">
+        <input type="radio" id="part3" name="window" value="3">
+        <span class="mini" aria-hidden="true"></span>
+        <span><strong>3. 笔记放右下角</strong><span>选中笔记窗口，按住 ⌥⌘，点右下格。三扇窗都能看见了。</span></span>
+      </label>
+    </fieldset>
+  </article>
+  <section class="follow">
+    <div>
+      <h2>想放回原位？</h2>
+      <p>点选要恢复的窗口，再打开面板，点右上角的「还原」。如果想恢复三扇窗，就分别做一次。退出 Grid 后，这一轮的还原记录会清除。</p>
+    </div>
+    <div>
+      <h2>右边的窗口放不下？</h2>
+      <p>有的应用限制最小尺寸。先试试更宽的区域，或只保留两扇并排的窗口。也可以先在网页上练习拖选。</p>
+      <p><a href="./#demo-title">试试拖格</a> · <a href="support.html#first-layout">双窗并排</a></p>
+    </div>
+  </section>
+  <div class="guide-actions">
+    <a class="action" href="support.html#start">免费安装 Grid <span aria-hidden="true">→</span></a>
+    <a href="support.html#shortcut">按键没反应？查看实际快捷键</a>
+    <a href="support.html#feedback">说说你想怎么摆</a>
+  </div>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p class="credits">Grid · 蒋志平</p>
+    <nav class="footer-nav" aria-label="页脚">
+      <a href="support.html">使用帮助</a><a href="support.html#feedback">反馈</a><a href="privacy.html">隐私政策</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
