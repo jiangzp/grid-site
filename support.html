@@ -41,7 +41,7 @@
           <li>在 Grid 的「通用」里点「前往授权…」，按系统提示允许 Grid 移动窗口。若提示「选取 App」，只选需要 Grid 整理窗口的应用。</li>
         </ol>
         <details><summary>核对安装包的 SHA-256</summary><code>41219687a1b9547b48f44900f55ee60abfdce804658628e60a6e835a8c490c69</code></details>
-        <p>没有看到提示？<a href="#access">手动设置权限</a>。</p>
+        <p>没有看到提示，或已授权仍不能移动？<a href="#access">检查窗口控制权限</a>。</p>
       </section>
       <section id="first-layout">
         <h2>把文稿和资料并排放</h2>
@@ -68,8 +68,19 @@
       <section><h2>为什么某个窗口放不进选区？</h2><p>先退出 macOS 全屏模式。部分应用会规定最小尺寸，或者固定窗口大小。可以试试更大的区域，例如把四分屏换成半屏。</p></section>
       <section id="access">
         <h2>怎么设置或撤销授权？</h2>
-        <p>打开「系统设置 → 隐私与安全 → 设备控制和数据访问」，在列表中开启 Grid。较早的系统请到「隐私与安全性 → 辅助功能」里开启 Grid。</p>
-        <p>如果看到「系统与 App 保护覆盖」，按提示为 Grid 选取应用。只有部分窗口无法移动时，先检查对应的应用是否已获允许。</p>
+        <p>在 Grid 的「通用」里点「前往授权…」，在系统设置里开启 Grid。不同版本的 macOS 使用不同的名称。</p>
+        <ul>
+          <li>看到「系统与 App 保护覆盖」时，按提示只选需要 Grid 整理窗口的应用。<a href="https://support.apple.com/zh-cn/149699">查看 Apple 对权限范围的说明</a></li>
+          <li>在 macOS 27.2 上，前往「隐私与安全 → 设备控制和数据访问」。更早的版本可在「隐私与安全性」里找「辅助功能」。</li>
+        </ul>
+        <details id="access-help">
+          <summary>已经开启，窗口还是不动？</summary>
+          <ol>
+            <li><strong>只有一个应用受影响。</strong>退出全屏，试试用鼠标拖动窗口。若系统允许选择应用，检查是否选中了这个应用。如窗口太大，试着换个更大的区域。</li>
+            <li><strong>所有应用都受影响。</strong>点一个普通窗口，从菜单栏打开 Grid，选「左半屏」。能移动就<a href="#shortcut">检查快捷键</a>。仍提示授权时，确认运行的是从本站下载并放在「应用程序」里的 Grid。退出再打开它，重新检查权限。不要给来源不明的同名应用授权。</li>
+          </ol>
+          <p><a href="#feedback">告诉我们卡在哪一步</a>。请写明 macOS 版本、Grid 版本和下载来源，无需提供窗口标题或私人截图。</p>
+        </details>
         <p>要撤销授权，在同一处关闭或移除 Grid。撤销后，Grid 就无法移动其他应用的窗口了。</p>
       </section>
       <section id="feedback">

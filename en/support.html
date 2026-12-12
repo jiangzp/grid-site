@@ -41,7 +41,7 @@
           <li>In Grid’s 通用 (General) tab, click 前往授权… (Grant Access). Follow the prompts to let Grid move windows. If you see Choose Apps, select only the apps whose windows you want Grid to arrange.</li>
         </ol>
         <details><summary>Check the ZIP’s SHA-256</summary><code>41219687a1b9547b48f44900f55ee60abfdce804658628e60a6e835a8c490c69</code></details>
-        <p>No prompt? <a href="#access">Find the permission in System Settings</a>.</p>
+        <p>No prompt, or still unable to move windows? <a href="#access">Check window control access</a>.</p>
       </section>
       <section id="first-layout">
         <h2>Put a draft next to your notes</h2>
@@ -68,8 +68,19 @@
       <section><h2>Why won’t a window fit?</h2><p>Leave macOS full-screen mode first. Some apps require a minimum size or use fixed-size windows. Try a larger area, such as a half instead of a quarter.</p></section>
       <section id="access">
         <h2>How do I grant or revoke access?</h2>
-        <p>Open System Settings → Privacy &amp; Security → Device Control and Data Access. Turn on Grid in the list. On earlier systems, look under Privacy &amp; Security → Accessibility.</p>
-        <p>If you see System &amp; App Protection Override, follow the prompts to choose which apps Grid can access. If some windows move and others don’t, check that you allowed the affected app.</p>
+        <p>In Grid’s 通用 (General) tab, click 前往授权… (Grant Access). Turn on Grid in System Settings. The name of this setting varies by macOS version.</p>
+        <ul>
+          <li>If you see System &amp; App Protection Override, choose only the apps whose windows you want Grid to arrange. <a href="https://support.apple.com/en-us/149699">Read Apple’s guide to access levels</a>.</li>
+          <li>On macOS 27.2, look under Privacy &amp; Security → Device Control and Data Access. On earlier versions, look for Accessibility under Privacy &amp; Security.</li>
+        </ul>
+        <details id="access-help">
+          <summary>Access is on but windows still won’t move?</summary>
+          <ol>
+            <li><strong>Only one app is affected.</strong> Exit full screen and try dragging the window yourself. If macOS lets you choose apps, check that Grid has access to this app. Try a larger area in case the window has a minimum size.</li>
+            <li><strong>All apps are affected.</strong> Select a regular window, open Grid from the menu bar and choose 左半屏 (Left Half). If it moves, <a href="#shortcut">check your shortcut</a>. If Grid still asks for access, verify that you’re running the copy from this site in Applications. Quit and reopen it, then check access again. Verify the source of any app named Grid before granting access.</li>
+          </ol>
+          <p><a href="#feedback">Tell us where you got stuck</a>. Include your macOS version, Grid version and download source. Leave out window titles and private screenshots.</p>
+        </details>
         <p>To revoke access, turn off or remove Grid in the same settings. Grid will no longer be able to move other apps’ windows.</p>
       </section>
       <section id="feedback">
