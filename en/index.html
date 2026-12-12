@@ -20,8 +20,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/grid.png" type="image/png">
   <link rel="stylesheet" href="../site.css?v=102">
-  <link rel="stylesheet" href="../home.css?v=1">
-  <script src="../site.js?v=101" defer></script>
+  <link rel="stylesheet" href="../home.css?v=3">
+  <script src="../site.js?v=103" defer></script>
 </head>
 <body class="home">
 <a href="#main" class="skip">Skip to content</a>
@@ -38,46 +38,85 @@
   <section class="hero" aria-labelledby="headline">
     <div class="hero-copy">
       <h1 id="headline">Room for <em>both.</em></h1>
-      <p class="lede"><span>Photo on the left. Notes on the right.</span> <span>Drag across the grid to size a window.</span></p>
+      <p class="lede">Click a tile to move the photo. Drag across tiles to resize it.</p>
+    </div>
+    <figure class="demo" id="demo-title" aria-labelledby="demo-hint">
+      <div class="desktop" role="group" aria-label="Example desktop">
+        <button type="button" class="window journal" data-select="notes" aria-pressed="false" aria-label="Select the notes window">
+          <span class="bar"><span class="traffic"><i></i><i></i><i></i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18M8 13h8m-8 3h5"/><rect x="3" y="4" width="18" height="16" rx="3"/></svg></span>
+          <span class="page">
+            <small>FIELD NOTES　/　SEPTEMBER</small>
+            <b>By the lake</b>
+            <span>First light on the peaks.<br>Then on the water.</span>
+            <span>Before the first breeze, every mountain had a twin.<i></i></span>
+          </span>
+        </button>
+        <button type="button" class="window photo" data-select="photo" aria-pressed="true" aria-label="Select the photo window">
+          <span class="bar"><span class="traffic"><i></i><i></i><i></i></span><span>Alpine Lake.jpg</span></span>
+          <img src="../assets/alpine-lake.jpg" width="960" height="600" alt="" fetchpriority="high" draggable="false">
+        </button>
+        <div class="preview" aria-hidden="true" hidden><span></span></div>
+      </div>
+      <div class="picker" role="group" aria-label="Try the Grid panel">
+        <div class="toolbar">
+          <div class="targets" role="group" aria-label="Choose a window">
+            <button type="button" data-select="photo" data-hint="Click a tile to move the photo. Drag across tiles to resize it." aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="15" cy="8.5" r="1.2"/></svg>Photo</button>
+            <button type="button" data-select="notes" data-hint="Click a tile to move your notes. Drag across tiles to resize." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18M8 13h8m-8 3h5"/><rect x="3" y="4" width="18" height="16" rx="3"/></svg>Notes</button>
+          </div>
+          <div class="controls" role="group" aria-label="Window actions">
+              <button type="button" data-action="center" aria-label="Center" title="Center"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><rect x="7" y="8" width="10" height="8" rx="1" fill="currentColor" stroke="none"/></svg><span>Center</span></button>
+              <button type="button" data-action="fill" aria-label="Maximize" title="Maximize"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m0-5 6 6m5 10h5v-5m0 5-6-6M15 4h5v5m0-5-6 6M9 20H4v-5m0 5 6-6"/></svg><span>Maximize</span></button>
+              <button type="button" data-action="restore" aria-label="Restore" title="Restore"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5-5 5 5 5M4 10h10a6 6 0 0 1 6 6v2"/></svg><span>Restore</span></button>
+          </div>
+        </div>
+        <div class="layouts">
+            <div class="layout" role="group" aria-label="2 × 1">
+              <span aria-hidden="true">2 × 1</span>
+              <div class="tiles" data-columns="2" data-rows="1">
+                <button type="button" aria-label="Left half" aria-pressed="false"><i></i></button>
+                <button type="button" aria-label="Right half" aria-pressed="false" tabindex="-1"><i></i></button>
+              </div>
+            </div>
+            <div class="layout" role="group" aria-label="2 × 2">
+              <span aria-hidden="true">2 × 2</span>
+              <div class="tiles" data-columns="2" data-rows="2">
+                <button type="button" aria-label="Top left" aria-pressed="false"><i></i></button>
+                <button type="button" aria-label="Top right" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="Bottom left" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="Bottom right" aria-pressed="false" tabindex="-1"><i></i></button>
+              </div>
+            </div>
+            <div class="layout" role="group" aria-label="3 × 1">
+              <span aria-hidden="true">3 × 1</span>
+              <div class="tiles" data-columns="3" data-rows="1">
+                <button type="button" aria-label="Left third" aria-pressed="false"><i></i></button>
+                <button type="button" aria-label="Middle third" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="Right third" aria-pressed="false" tabindex="-1"><i></i></button>
+              </div>
+            </div>
+            <div class="layout" role="group" aria-label="3 × 2">
+              <span aria-hidden="true">3 × 2</span>
+              <div class="tiles" data-columns="3" data-rows="2">
+                <button type="button" aria-label="Top left" aria-pressed="false"><i></i></button>
+                <button type="button" aria-label="Top middle" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="Top right" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="Bottom left" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="Bottom middle" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="Bottom right" aria-pressed="false" tabindex="-1"><i></i></button>
+              </div>
+            </div>
+        </div>
+      </div>
+      <figcaption class="sr-only" id="demo-hint">Pick Photo or Notes. Click a tile or drag across several. Use arrow keys to move, Shift and arrows to select a range, Enter to apply, or Escape to cancel.</figcaption>
+      <p role="status" class="sr-only"></p>
+    </figure>
+    <div class="get-grid">
       <div class="actions">
         <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Download for Mac</a>
         <a class="guide-link" href="support.html#start">Setup guide<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
       </div>
-      <p class="availability"><span>Grid 1.0.1 &nbsp;·&nbsp; macOS 13+</span> <span>&nbsp;·&nbsp; App in Simplified Chinese</span></p>
+      <p class="availability"><span>Grid 1.0.1 &nbsp;·&nbsp; macOS 13+</span> <span>&nbsp;·&nbsp; App in Simplified Chinese</span> <span>&nbsp;·&nbsp; <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/c87553d920c0277694d06b1a95b02d161ea19d57/downloads/Grid-1.0.1-macOS.zip">Mirror</a></span></p>
     </div>
-    <figure class="demo" id="demo-title" aria-labelledby="demo-hint">
-      <div class="desktop" role="img" aria-label="Try moving the lake photo. The journal stays in place on the right.">
-        <div class="journal" aria-hidden="true">
-          <div class="window-title"><div class="traffic"><i></i><i></i><i></i></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5 3-3 4 4-3 3M4 20l5-1L21 7l-4-4L5 15Z"/><path d="M12 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/></svg></div>
-          <div class="page">
-            <small>FIELD NOTES　/　SEPTEMBER</small>
-            <b>By the lake</b>
-            <p>First light on the peaks. Then on the water.</p>
-            <p>Before the first breeze, every mountain had a twin.<i></i></p>
-          </div>
-        </div>
-        <div class="demo-window">
-          <div class="window-title" aria-hidden="true"><div class="traffic"><i></i><i></i><i></i></div><span>Alpine Lake.jpg</span></div>
-          <img src="../assets/alpine-lake.jpg" width="960" height="600" alt="" fetchpriority="high">
-        </div>
-        <div class="preview" aria-hidden="true" hidden></div>
-      </div>
-      <div class="picker">
-        <div class="tiles" role="group" aria-label="Click a tile or drag across two">
-          <button type="button" data-position="first" aria-pressed="false" aria-label="Left third" title="Left third" data-result="Left third"><i></i></button>
-          <button type="button" data-position="middle" aria-pressed="false" aria-label="Middle third" title="Middle third" data-result="Middle third"><i></i></button>
-          <button type="button" data-position="right" aria-pressed="false" aria-label="Right third" title="Right third" data-result="Right third"><i></i></button>
-        </div>
-        <div class="controls" role="group" aria-label="Presets and restore">
-          <button type="button" data-position="left" aria-pressed="false" aria-label="Left half" title="Left half" data-result="Left half"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M5 7h5v10H5z" fill="currentColor" stroke="none"/></svg></button>
-          <button type="button" data-position="wide" aria-pressed="false" aria-label="Left two thirds" title="Left two thirds" data-result="Left two thirds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M5 7h9v10H5z" fill="currentColor" stroke="none"/></svg></button>
-          <button type="button" data-position="fill" aria-pressed="false" aria-label="Maximize" title="Maximize" data-result="Maximize"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m0-5 6 6m5 10h5v-5m0 5-6-6M15 4h5v5m0-5-6 6M9 20H4v-5m0 5 6-6"/></svg></button>
-          <button type="button" data-position="restore" aria-pressed="false" aria-label="Restore" title="Restore" data-result="Restore"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5-5 5 5 5M4 10h10a6 6 0 0 1 6 6v2"/></svg></button>
-        </div>
-      </div>
-      <figcaption id="demo-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3 20 10 13 12l-3 8Z" fill="currentColor"/><path d="m12 12 6 7"/></svg>Drag across two tiles to give the photo more room.</figcaption>
-      <p role="status" class="sr-only" data-end="Right two thirds"></p>
-    </figure>
   </section>
   <section class="features container" aria-label="Using Grid on your Mac">
     <article class="feature">

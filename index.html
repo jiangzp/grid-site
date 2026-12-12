@@ -20,8 +20,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/grid.png" type="image/png">
   <link rel="stylesheet" href="site.css?v=102">
-  <link rel="stylesheet" href="home.css?v=1">
-  <script src="site.js?v=101" defer></script>
+  <link rel="stylesheet" href="home.css?v=3">
+  <script src="site.js?v=103" defer></script>
 </head>
 <body class="home">
 <a href="#main" class="skip">跳到正文</a>
@@ -38,53 +38,92 @@
   <section class="hero" aria-labelledby="headline">
     <div class="hero-copy">
       <h1 id="headline">一边写，一边看。</h1>
-      <p class="lede"><span>照片在左，随笔在右。</span><span>拖过几格，窗口就位。</span></p>
+      <p class="lede">点一格，移动照片。拖过几格，调整大小。</p>
+    </div>
+    <figure class="demo" id="demo-title" aria-labelledby="demo-hint">
+      <div class="desktop" role="group" aria-label="模拟桌面">
+        <button type="button" class="window journal" data-select="notes" aria-pressed="false" aria-label="选中随笔窗口">
+          <span class="bar"><span class="traffic"><i></i><i></i><i></i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18M8 13h8m-8 3h5"/><rect x="3" y="4" width="18" height="16" rx="3"/></svg></span>
+          <span class="page">
+            <small>旅行手记　/　九月</small>
+            <b>湖边的早晨</b>
+            <span>光落在山尖，<br>又滑向湖面。</span>
+            <span>风还没来。<br>一座山，变成了两座。<i></i></span>
+          </span>
+        </button>
+        <button type="button" class="window photo" data-select="photo" aria-pressed="true" aria-label="选中照片窗口">
+          <span class="bar"><span class="traffic"><i></i><i></i><i></i></span><span>湖与山.jpg</span></span>
+          <img src="assets/alpine-lake.jpg" width="960" height="600" alt="" fetchpriority="high" draggable="false">
+        </button>
+        <div class="preview" aria-hidden="true" hidden><span></span></div>
+      </div>
+      <div class="picker" role="group" aria-label="试用 Grid 快捷面板">
+        <div class="toolbar">
+          <div class="targets" role="group" aria-label="选择要移动的窗口">
+            <button type="button" data-select="photo" data-hint="点一格，移动照片。拖过几格，调整大小。" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="15" cy="8.5" r="1.2"/></svg>照片</button>
+            <button type="button" data-select="notes" data-hint="点一格，移动随笔。拖过几格，调整大小。" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18M8 13h8m-8 3h5"/><rect x="3" y="4" width="18" height="16" rx="3"/></svg>随笔</button>
+          </div>
+          <div class="controls" role="group" aria-label="窗口操作">
+              <button type="button" data-action="center" aria-label="居中" title="居中"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><rect x="7" y="8" width="10" height="8" rx="1" fill="currentColor" stroke="none"/></svg><span>居中</span></button>
+              <button type="button" data-action="fill" aria-label="最大化" title="最大化"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m0-5 6 6m5 10h5v-5m0 5-6-6M15 4h5v5m0-5-6 6M9 20H4v-5m0 5 6-6"/></svg><span>最大化</span></button>
+              <button type="button" data-action="restore" aria-label="还原" title="还原"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5-5 5 5 5M4 10h10a6 6 0 0 1 6 6v2"/></svg><span>还原</span></button>
+          </div>
+        </div>
+        <div class="layouts">
+            <div class="layout" role="group" aria-label="2 × 1">
+              <span aria-hidden="true">2 × 1</span>
+              <div class="tiles" data-columns="2" data-rows="1">
+                <button type="button" aria-label="左半屏" aria-pressed="false"><i></i></button>
+                <button type="button" aria-label="右半屏" aria-pressed="false" tabindex="-1"><i></i></button>
+              </div>
+            </div>
+            <div class="layout" role="group" aria-label="2 × 2">
+              <span aria-hidden="true">2 × 2</span>
+              <div class="tiles" data-columns="2" data-rows="2">
+                <button type="button" aria-label="左上角" aria-pressed="false"><i></i></button>
+                <button type="button" aria-label="右上角" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="左下角" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="右下角" aria-pressed="false" tabindex="-1"><i></i></button>
+              </div>
+            </div>
+            <div class="layout" role="group" aria-label="3 × 1">
+              <span aria-hidden="true">3 × 1</span>
+              <div class="tiles" data-columns="3" data-rows="1">
+                <button type="button" aria-label="左侧三分之一" aria-pressed="false"><i></i></button>
+                <button type="button" aria-label="中间三分之一" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="右侧三分之一" aria-pressed="false" tabindex="-1"><i></i></button>
+              </div>
+            </div>
+            <div class="layout" role="group" aria-label="3 × 2">
+              <span aria-hidden="true">3 × 2</span>
+              <div class="tiles" data-columns="3" data-rows="2">
+                <button type="button" aria-label="左上" aria-pressed="false"><i></i></button>
+                <button type="button" aria-label="中上" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="右上" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="左下" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="中下" aria-pressed="false" tabindex="-1"><i></i></button>
+                <button type="button" aria-label="右下" aria-pressed="false" tabindex="-1"><i></i></button>
+              </div>
+            </div>
+        </div>
+      </div>
+      <figcaption class="sr-only" id="demo-hint">选择照片或随笔。点击网格中的一格，或拖过多格。方向键移动焦点，按住 Shift 可跨格选择，按回车应用，Esc 取消。</figcaption>
+      <p role="status" class="sr-only"></p>
+    </figure>
+    <div class="get-grid">
       <div class="actions">
         <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>免费下载 Grid</a>
         <a class="guide-link" href="support.html#start">安装指南<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
       </div>
-      <p class="availability"><span>Grid 1.0.1 &nbsp;·&nbsp; macOS 13+</span> <span>&nbsp;·&nbsp; 已通过 Apple 公证</span></p>
+      <p class="availability"><span>Grid 1.0.1 &nbsp;·&nbsp; macOS 13+</span> <span>&nbsp;·&nbsp; 已通过 Apple 公证</span> <span>&nbsp;·&nbsp; <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/c87553d920c0277694d06b1a95b02d161ea19d57/downloads/Grid-1.0.1-macOS.zip">备用下载</a></span></p>
     </div>
-    <figure class="demo" id="demo-title" aria-labelledby="demo-hint">
-      <div class="desktop" role="img" aria-label="网页分屏演示。移动湖景照片，右边的随笔留在原位。">
-        <div class="journal" aria-hidden="true">
-          <div class="window-title"><div class="traffic"><i></i><i></i><i></i></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5 3-3 4 4-3 3M4 20l5-1L21 7l-4-4L5 15Z"/><path d="M12 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/></svg></div>
-          <div class="page">
-            <small>旅行手记　/　九月</small>
-            <b>湖边的早晨</b>
-            <p>光落在山尖，<br>又滑向湖面。</p>
-            <p>风还没来。<br>一座山，变成了两座。<i></i></p>
-          </div>
-        </div>
-        <div class="demo-window">
-          <div class="window-title" aria-hidden="true"><div class="traffic"><i></i><i></i><i></i></div><span>湖与山.jpg</span></div>
-          <img src="assets/alpine-lake.jpg" width="960" height="600" alt="" fetchpriority="high">
-        </div>
-        <div class="preview" aria-hidden="true" hidden></div>
-      </div>
-      <div class="picker">
-        <div class="tiles" role="group" aria-label="点一格，或拖过相邻两格">
-          <button type="button" data-position="first" aria-pressed="false" aria-label="左侧三分之一" title="左侧三分之一" data-result="左侧三分之一"><i></i></button>
-          <button type="button" data-position="middle" aria-pressed="false" aria-label="中间三分之一" title="中间三分之一" data-result="中间三分之一"><i></i></button>
-          <button type="button" data-position="right" aria-pressed="false" aria-label="右侧三分之一" title="右侧三分之一" data-result="右侧三分之一"><i></i></button>
-        </div>
-        <div class="controls" role="group" aria-label="常用位置和还原">
-          <button type="button" data-position="left" aria-pressed="false" aria-label="左半屏" title="左半屏" data-result="左半屏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M5 7h5v10H5z" fill="currentColor" stroke="none"/></svg></button>
-          <button type="button" data-position="wide" aria-pressed="false" aria-label="左侧三分之二" title="左侧三分之二" data-result="左侧三分之二"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M5 7h9v10H5z" fill="currentColor" stroke="none"/></svg></button>
-          <button type="button" data-position="fill" aria-pressed="false" aria-label="最大化" title="最大化" data-result="最大化"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m0-5 6 6m5 10h5v-5m0 5-6-6M15 4h5v5m0-5-6 6M9 20H4v-5m0 5 6-6"/></svg></button>
-          <button type="button" data-position="restore" aria-pressed="false" aria-label="还原" title="还原" data-result="还原"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5-5 5 5 5M4 10h10a6 6 0 0 1 6 6v2"/></svg></button>
-        </div>
-      </div>
-      <figcaption id="demo-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3 20 10 13 12l-3 8Z" fill="currentColor"/><path d="m12 12 6 7"/></svg>从第一格拖到第二格，给照片多一点空间。</figcaption>
-      <p role="status" class="sr-only" data-end="右侧三分之二"></p>
-    </figure>
   </section>
   <section class="features container" aria-label="在 Mac 上使用 Grid">
     <article class="feature">
       <div class="words">
-        <h2>指到哪儿，放到哪儿。</h2>
-        <p>按住 <kbd aria-label="Option 和 Command">⌥⌘</kbd>，鼠标旁就会出现网格。指向一格，看一眼预览。点一下，窗口就到那儿。想宽一点，拖过两格就好。</p>
-        <p>看完放大的照片，点「还原」回到原位。</p>
+        <h2>就在鼠标旁。</h2>
+        <p>在 Mac 上，先选中想移动的窗口。按住 <kbd aria-label="Option 和 Command">⌥⌘</kbd>，网格就会出现在鼠标旁。也可以点菜单栏里的 Grid。</p>
+        <p>指向一格先看预览，合适就点一下。临时放大看细节，点「还原」回到原位。</p>
         <a href="support.html#first-layout">试试把两个窗口并排放<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
       </div>
       <a class="shot" href="assets/palette.png" aria-label="查看快捷面板原图"><img src="assets/palette-preview.webp" loading="lazy" width="924" height="578" alt="Grid 的原生快捷面板，访达窗口选中左半屏，旁边还有四分屏和六分屏。" /></a>
