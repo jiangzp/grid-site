@@ -20,8 +20,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/grid.png" type="image/png">
   <link rel="stylesheet" href="../site.css?v=102">
-  <link rel="stylesheet" href="../home.css?v=3">
-  <script src="../site.js?v=103" defer></script>
+  <link rel="stylesheet" href="../home.css?v=4">
+  <script src="../site.js?v=104" defer></script>
 </head>
 <body class="home">
 <a href="#main" class="skip">Skip to content</a>
@@ -38,7 +38,7 @@
   <section class="hero" aria-labelledby="headline">
     <div class="hero-copy">
       <h1 id="headline">Room for <em>both.</em></h1>
-      <p class="lede">Click a tile to move the photo. Drag across tiles to resize it.</p>
+      <p class="lede"><span>Select a window. </span><span>Click a tile to move it or drag across tiles to resize.</span></p>
     </div>
     <figure class="demo" id="demo-title" aria-labelledby="demo-hint">
       <div class="desktop" role="group" aria-label="Example desktop">
@@ -59,9 +59,9 @@
       </div>
       <div class="picker" role="group" aria-label="Try the Grid panel">
         <div class="toolbar">
-          <div class="targets" role="group" aria-label="Choose a window">
-            <button type="button" data-select="photo" data-hint="Click a tile to move the photo. Drag across tiles to resize it." aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="15" cy="8.5" r="1.2"/></svg>Photo</button>
-            <button type="button" data-select="notes" data-hint="Click a tile to move your notes. Drag across tiles to resize." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18M8 13h8m-8 3h5"/><rect x="3" y="4" width="18" height="16" rx="3"/></svg>Notes</button>
+          <div class="current-app" aria-label="Current window">
+            <span data-name="photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="15" cy="8.5" r="1.2"/></svg>Photo</span>
+            <span data-name="notes" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18M8 13h8m-8 3h5"/><rect x="3" y="4" width="18" height="16" rx="3"/></svg>Notes</span>
           </div>
           <div class="controls" role="group" aria-label="Window actions">
               <button type="button" data-action="center" aria-label="Center" title="Center"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><rect x="7" y="8" width="10" height="8" rx="1" fill="currentColor" stroke="none"/></svg><span>Center</span></button>
@@ -107,7 +107,7 @@
             </div>
         </div>
       </div>
-      <figcaption class="sr-only" id="demo-hint">Pick Photo or Notes. Click a tile or drag across several. Use arrow keys to move, Shift and arrows to select a range, Enter to apply, or Escape to cancel.</figcaption>
+      <figcaption class="sr-only" id="demo-hint">Select the photo or notes window on the desktop. Click a tile or drag across several. Use arrow keys to move, Shift and arrows to select a range, Enter to apply, or Escape to cancel.</figcaption>
       <p role="status" class="sr-only"></p>
     </figure>
     <div class="get-grid">
@@ -121,20 +121,38 @@
   <section class="features container" aria-label="Using Grid on your Mac">
     <article class="feature">
       <div class="words">
-        <h2>A layout at your fingertips.</h2>
-        <p>Hold <kbd aria-label="Option and Command">⌥⌘</kbd> to bring up Grid. Hover to preview a spot, click to take it, or drag across a few tiles for more room.</p>
-        <p>Enlarge a photo for a closer look. Click Restore to put it right back where it was.</p>
+        <h2>Right by your pointer.</h2>
+        <p>Select a window and hold <kbd aria-label="Option and Command">⌥⌘</kbd>. A small grid appears beside your pointer.</p>
+        <p>Hover to preview a spot. Click to put your window there.</p>
         <a href="support.html#first-layout">Try two windows side by side<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
       </div>
-      <a class="shot" href="../assets/palette.png" aria-label="Open the full-size palette screenshot"><img src="../assets/palette-preview.webp" loading="lazy" width="924" height="578" alt="The native Grid palette in Chinese, showing Finder with the left half selected." /></a>
+      <div class="key-scene" role="img" aria-label="The grid appears beside the pointer while Option and Command are held.">
+        <div class="keys" aria-hidden="true">
+          <span><b>⌥</b>option</span><span><b>⌘</b>command</span>
+        </div>
+        <div class="key-grid" aria-hidden="true">
+          <span><i></i><i></i></span><span><i></i><i></i><i></i><i></i></span>
+          <span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        </div>
+        <svg class="pointer" viewBox="-2 -2 40 49" aria-hidden="true"><path d="M2 1v35l9-8 7 15 7-3-7-15 13-.4z" fill="#162742" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
+      </div>
     </article>
     <article class="feature">
       <div class="words">
-        <h2>Make it yours.</h2>
+        <h2>Save your favorite split.</h2>
         <p>Two columns for your draft, one for your sources. Draw the space for your draft in the editor and call it Writing. Next time, it’s a click away.</p>
         <a href="mac-three-windows.html">Make space for a third window<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
       </div>
-      <a class="shot editor" href="../assets/editor.png" aria-label="Open the full-size editor screenshot"><img src="../assets/editor-preview.webp" loading="lazy" width="768" height="629" alt="The native layout editor in Chinese with the left two thirds selected for a writing window." /></a>
+      <div class="proportion" role="img" aria-label="Writing occupies the first two columns. The third is free for reference material.">
+        <div class="sketch" aria-hidden="true">
+          <div class="sheet">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <div class="lines"></div>
+            <span class="tag">Writing</span>
+          </div>
+          <div class="spare"></div>
+        </div>
+      </div>
     </article>
   </section>
   <aside class="closing container">

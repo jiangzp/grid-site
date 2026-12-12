@@ -1,9 +1,9 @@
 const demo = document.querySelector('.demo');
 if (demo) {
   const preview = demo.querySelector('.preview');
-  const hint = document.querySelector('.lede');
   const status = demo.querySelector('[role=status]');
-  const targets = [...demo.querySelectorAll('[data-select]')];
+  const targets = [...demo.querySelectorAll('.window')];
+  const names = [...demo.querySelectorAll('.current-app [data-name]')];
   const tiles = [...demo.querySelectorAll('.tiles button')];
   const placements = new Map();
   let active = demo.querySelector('.photo');
@@ -20,9 +20,8 @@ if (demo) {
   }
 
   function announce(label) {
-    const selected = demo.querySelector('.targets [aria-pressed=true]');
+    const selected = names.find(name => !name.hidden);
     status.textContent = label ? selected.textContent + ' · ' + label : selected.textContent;
-    hint.textContent = selected.dataset.hint;
   }
 
   function markPlacement() {
@@ -65,7 +64,8 @@ if (demo) {
       cancel();
       const id = button.dataset.select;
       for (const el of targets) el.setAttribute('aria-pressed', String(el.dataset.select === id));
-      active = demo.querySelector('.window[aria-pressed=true]');
+      for (const name of names) name.hidden = name.dataset.name !== id;
+      active = button;
       markPlacement();
       announce();
     });
