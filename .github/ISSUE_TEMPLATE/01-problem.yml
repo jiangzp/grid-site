@@ -1,0 +1,20 @@
+name: 报告问题 / Report a problem
+description: 安装、授权、窗口移动、还原或布局保存 / Installation, permissions or window behavior
+body:
+  - type: markdown
+    attributes:
+      value: |
+        此处公开可见。请勿附上文件名、窗口标题、账号、完整日志或未遮挡的截图。需要私下沟通时请用[邮件](https://grid.zpj.io/support.html#feedback)。
+        This report is public. Omit file names, window titles, account details, full logs and unredacted screenshots. For private help, [use email](https://grid.zpj.io/en/support.html#feedback).
+  - type: input
+    id: environment
+    attributes:
+      label: 版本与环境 / Versions and setup
+      description: Grid 和 macOS 版本、涉及的应用、显示器数量。知道多少写多少。 / Grid and macOS versions, affected app and display count, if known.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 做了什么，哪里出了问题？ / What did you do and what went wrong?
+      description: 描述操作、预期和实际结果。偶尔发生也可以报告。 / Describe your steps, what you expected and what happened. Intermittent issues are welcome.
+    validations:
+      required: true

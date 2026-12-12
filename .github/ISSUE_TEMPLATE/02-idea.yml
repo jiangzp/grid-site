@@ -1,0 +1,20 @@
+name: 功能建议 / Suggest an improvement
+description: 说说你想省去的操作 / Tell us which steps you want to save
+body:
+  - type: markdown
+    attributes:
+      value: |
+        此处公开可见。只需描述操作，不要填写私人信息或文档名。
+        This page is public. Describe the workflow without personal data or document names.
+  - type: textarea
+    id: situation
+    attributes:
+      label: 上次整理窗口时想做什么？ / What were you trying to do?
+      description: 你正在搭配哪些类型的窗口？哪一步最费事？ / Which kinds of windows were you using together? What took the most effort?
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: 现在怎么处理，多久遇到一次？ / How do you handle it now, and how often?
+      description: 可选。也欢迎告诉我们哪一步已经不需要了。 / Optional. Let us know if there is a step you no longer need.
