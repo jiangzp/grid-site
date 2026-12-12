@@ -15,8 +15,7 @@
   <meta property="og:url" content="https://grid.zpj.io/support.html">
   <meta property="og:image" content="https://grid.zpj.io/assets/palette.png">
   <link rel="icon" href="assets/grid.png" type="image/png">
-  <link rel="stylesheet" href="site.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=101">
 </head>
 <body>
 <a href="#main" class="skip">跳到正文</a>
@@ -31,13 +30,13 @@
 </header>
 <main id="main" class="container document">
     <header><p class="eyebrow">Grid for Mac</p><h1>使用帮助</h1><p class="intro">Grid 适用于搭载 Apple 芯片或 Intel 处理器的 Mac，需要 macOS 13 或更高版本。</p>
-    <div class="contact"><p>需要帮助？联系开发者</p><a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a></div></header>
+    <div class="contact"><p><a href="#feedback">报告问题或提建议</a></p><a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a></div></header>
     <div class="prose">
       <section id="start">
         <h2>安装 Grid</h2>
         <ol>
-          <li><a href="https://grid.zpj.io/downloads/Grid-1.0-macOS.zip" download>下载 Grid 1.0</a>（ZIP，1.6 MB）。如果下载后仍是压缩包，双击解压。</li>
-          <li>把 Grid 拖到「应用程序」里，再打开它。</li>
+          <li><a href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download>下载 Grid 1.0.1</a>（ZIP，1.6 MB）。如果下载后仍是压缩包，双击解压。</li>
+          <li>把 Grid 拖到「应用程序」里并打开。若提示同名应用已存在，先<a href="#update">确认来源</a>。</li>
           <li>在 Grid 的「通用」里点「前往授权…」，按系统提示允许 Grid 移动窗口。若提示「选取 App」，只选需要 Grid 整理窗口的应用。</li>
         </ol>
         <p>没有看到提示？<a href="#access">手动设置权限</a>。</p>
@@ -45,11 +44,14 @@
       <section>
         <h2>试试左半屏</h2>
         <p>点一下要移动的窗口，按住 ⌥ Option 和 ⌘ Command，在鼠标旁的面板里点选左半屏。窗口会移到左侧，给右边的工作留出空间。</p>
+        <p>想多占一点空间？在 3 × 1 网格上从左格拖到中格，松开鼠标就能占左边三分之二。</p>
         <p>如果没看到面板，右键点菜单栏的网格图标，选「设置…」，在「通用」里查看当前快捷键。</p>
       </section>
-      <section>
-        <h2>怎么升级？</h2>
-        <p>右键点菜单栏的网格图标，退出旧版。将解压后的新版拖到「应用程序」，如有提示，选「替换」。重新打开 Grid，如需再次授权，按系统提示操作。</p>
+      <section id="update">
+        <h2>怎么升级到 1.0.1？</h2>
+        <p>只有旧版也来自 <strong>grid.zpj.io</strong> 才选「替换」。其他开发者也有名为 Grid 的应用。来源不确定时，请先取消替换。</p>
+        <p>右键点菜单栏的网格图标，退出旧版。把新版拖到「应用程序」并替换，再打开它。如需重新授权，按系统提示操作。</p>
+        <p>1.0.1（2026 年 12 月 12 日）修复了重启后部分自定义隐藏布局消失、分组顺序改变的问题。已经丢失的布局需要重新添加。</p>
       </section>
       <section><h2>怎么只用鼠标操作？</h2><p>默认情况下，点菜单栏的网格图标就能打开面板。右键点图标可以打开菜单，再选「显示布局面板」。</p></section>
       <section><h2>怎么撤销刚才的移动？</h2><p>在这个窗口仍处于前台时打开布局面板，点右上角的「还原」箭头。窗口会回到这一轮布局开始前的位置和大小。还原后，下次排这个窗口时，Grid 会记下新的起点。退出 Grid 会清除还原记录。</p></section>
@@ -60,6 +62,12 @@
         <p>打开「系统设置 → 隐私与安全 → 设备控制和数据访问」，在列表中开启 Grid。较早的系统请到「隐私与安全性 → 辅助功能」里开启 Grid。</p>
         <p>如果看到「系统与 App 保护覆盖」，按提示为 Grid 选取应用。</p>
         <p>要撤销授权，在同一处关闭或移除 Grid。撤销后，Grid 就无法移动其他应用的窗口了。</p>
+      </section>
+      <section id="feedback">
+        <h2>反馈与建议</h2>
+        <p><a href="mailto:jiangzp.cs@icloud.com?subject=%5BGrid%5D%20%E6%8A%A5%E5%91%8A%E9%97%AE%E9%A2%98&amp;body=Grid%20%E7%89%88%E6%9C%AC%E5%92%8C%20macOS%20%E7%89%88%E6%9C%AC%0D%0A%0D%0A%E5%BA%94%E7%94%A8%E5%90%8D%E7%A7%B0%E3%80%81%E6%98%BE%E7%A4%BA%E5%99%A8%E6%95%B0%E9%87%8F%0D%0A%0D%0A%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4%0D%0A%0D%0A%E9%A2%84%E6%9C%9F%E7%BB%93%E6%9E%9C%E5%92%8C%E5%AE%9E%E9%99%85%E5%8F%91%E7%94%9F%E7%9A%84%E6%83%85%E5%86%B5%0D%0A">报告问题</a> · <a href="mailto:jiangzp.cs@icloud.com?subject=%5BGrid%5D%20%E4%BD%BF%E7%94%A8%E5%BB%BA%E8%AE%AE&amp;body=%E6%88%91%E4%B8%8A%E6%AC%A1%E6%95%B4%E7%90%86%E7%AA%97%E5%8F%A3%E6%97%B6%E6%83%B3%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F%0D%0A%0D%0A%E7%8E%B0%E5%9C%A8%E5%93%AA%E4%B8%80%E6%AD%A5%E6%9C%80%E8%B4%B9%E4%BA%8B%EF%BC%9F%E5%A4%9A%E4%B9%85%E9%81%87%E5%88%B0%E4%B8%80%E6%AC%A1%EF%BC%9F%0D%0A">提功能建议</a></p>
+        <p>点上面的链接可打开邮件草稿，发送前可以修改。请勿附上私人文档、窗口标题或账号信息。没有默认邮件应用？可直接写信给 <a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a>。</p>
+        <p>也可以在 <a href="https://github.com/jiangzp/grid-site/issues">GitHub 公开反馈</a>。请先搜索已有问题，再补充遇到问题的步骤，或说说你想省掉的操作。</p>
       </section>
     </div>
   </main>

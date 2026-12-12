@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Grid · Mac 窗口布局工具</title>
-  <meta name="description" content="在鼠标旁点选半屏、三分屏或自定义区域，Grid 会移动并缩放当前 Mac 窗口。此处可以直接试分屏。">
+  <title>Grid · 窗口布局｜Mac 拖格分屏工具</title>
+  <meta name="description" content="按住 ⌥⌘，在鼠标旁点一格或拖过几格，让当前 Mac 窗口占半屏、三分之二或自定义区域。可先预览，再还原。可在网页上直接试分屏。">
   <meta name="theme-color" content="#f9faf7">
   <link rel="canonical" href="https://grid.zpj.io/">
   <link rel="alternate" hreflang="zh-Hans" href="https://grid.zpj.io/">
   <link rel="alternate" hreflang="en" href="https://grid.zpj.io/en/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Grid · Mac 窗口布局工具">
-  <meta property="og:description" content="在鼠标旁点选半屏、三分屏或自定义区域，Grid 会移动并缩放当前 Mac 窗口。此处可以直接试分屏。">
+  <meta property="og:title" content="Grid · 窗口布局｜Mac 拖格分屏工具">
+  <meta property="og:description" content="按住 ⌥⌘，在鼠标旁点一格或拖过几格，让当前 Mac 窗口占半屏、三分之二或自定义区域。可先预览，再还原。可在网页上直接试分屏。">
   <meta property="og:url" content="https://grid.zpj.io/">
   <meta property="og:image" content="https://grid.zpj.io/assets/palette.png">
   <link rel="icon" href="assets/grid.png" type="image/png">
-  <link rel="stylesheet" href="site.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=101">
+  <script src="site.js?v=101" defer></script>
 </head>
 <body>
 <a href="#main" class="skip">跳到正文</a>
@@ -25,7 +25,7 @@
     <a class="brand" href="./" aria-label="Grid 首页"><img src="assets/grid.png" alt="" width="40" height="40">Grid</a>
     <nav class="site-nav" aria-label="主导航">
       <a href="support.html">使用帮助</a>
-      <a class="lang" href="en/./" hreflang="en" lang="en">English</a>
+      <a class="lang" href="en/" hreflang="en" lang="en">English</a>
     </nav>
   </div>
 </header>
@@ -33,31 +33,38 @@
   <section class="hero" aria-labelledby="headline">
     <div class="hero-copy">
       <p class="eyebrow">Mac 窗口布局工具 · macOS 13+</p>
-      <h1 id="headline">点一下，<br>窗口就到位。</h1>
-      <p class="lede">按住 <kbd aria-label="Option 和 Command">⌥⌘</kbd>，在鼠标旁选一格。当前窗口就会移过去，给手边的其他工作腾出空间。</p>
+      <h1 id="headline">拖过几格，<br>窗口占几格。</h1>
+      <p class="lede">按住 <kbd aria-label="Option 和 Command">⌥⌘</kbd>，在鼠标旁的三列网格上，从左格拖到中格。文稿占左边三分之二，右边留给参考资料。</p>
       <div class="actions">
-        <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0-macOS.zip" download>下载 Grid 1.0 <span aria-hidden="true">↓</span></a>
+        <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download>免费下载 Grid 1.0.1 <span aria-hidden="true">↓</span></a>
         <a class="guide-link" href="support.html#start">安装指南</a>
       </div>
     </div>
     <figure class="demo" aria-labelledby="demo-title">
-      <figcaption id="demo-title">选一个位置，试试分屏</figcaption>
+      <figcaption id="demo-title">试试看，从左格拖到中间</figcaption>
       <div class="desktop" role="img" aria-label="网页分屏演示，在示例桌面移动一张山湖照片。">
         <div class="demo-window"><div class="window-title"><div class="traffic" aria-hidden="true"><i></i><i></i><i></i></div><span>山间湖泊.jpg</span></div><img src="assets/alpine-lake.jpg" width="960" height="600" alt=""></div>
+        <div class="preview" aria-hidden="true" hidden></div>
       </div>
-      <div class="controls" role="group" aria-label="试选窗口位置">
-            <button type="button" data-position="left" aria-pressed="false" data-result="照片窗口已移到左半屏。"><span aria-hidden="true" class="layout-icon left"></span>左半屏</button>
-            <button type="button" data-position="right" aria-pressed="false" data-result="照片窗口已移到屏幕右侧三分之一。"><span aria-hidden="true" class="layout-icon right"></span>右侧 ⅓</button>
-            <button type="button" data-position="fill" aria-pressed="false" data-result="照片窗口已铺满演示桌面。"><span aria-hidden="true" class="layout-icon fill"></span>最大化</button>
+      <div class="tiles" role="group" aria-label="点选一格或拖过连续的格子">
+        <button type="button" data-position="first" aria-pressed="false" data-result="左侧三分之一">左 ⅓</button>
+        <button type="button" data-position="middle" aria-pressed="false" data-result="中间三分之一">中 ⅓</button>
+        <button type="button" data-position="right" aria-pressed="false" data-result="右侧三分之一">右 ⅓</button>
       </div>
-      <p role="status" class="sr-only"></p>
+      <div class="controls" role="group" aria-label="快速选择和还原">
+        <button type="button" data-position="left" aria-pressed="false" data-result="左半屏"><span aria-hidden="true" class="layout-icon left"></span>左半屏</button>
+        <button type="button" data-position="wide" aria-pressed="false" data-result="左侧三分之二"><span aria-hidden="true" class="layout-icon wide"></span>左 ⅔</button>
+        <button type="button" data-position="fill" aria-pressed="false" data-result="整个桌面"><span aria-hidden="true" class="layout-icon fill"></span>最大化</button>
+        <button type="button" data-position="restore" aria-pressed="false" data-result="初始位置和大小"><span aria-hidden="true" class="layout-icon restore"></span>还原</button>
+      </div>
+      <p role="status" class="sr-only" data-end="右侧三分之二"></p>
     </figure>
   </section>
   <section class="features" aria-labelledby="how">
     <h2 id="how">在 Mac 上怎么用</h2>
     <div class="feature-grid">
-      <article class="feature"><h3>指向哪里，就预览哪里</h3>
-        <p>按住快捷键，指向面板里的左半屏，桌面上就会出现蓝框。点一下确认，或松开快捷键取消。</p>
+      <article class="feature"><h3>先预览，随时能还原</h3>
+        <p>按住快捷键，指向一格看蓝框预览。点一下摆好当前窗口，或松开快捷键取消。想回到原位？再打开面板，点右上角的「还原」。</p>
         <a class="shot" href="assets/palette.png" aria-label="查看快捷面板原图"><img src="assets/palette-preview.webp" loading="lazy" width="924" height="578" alt="Grid 的原生快捷面板，访达窗口选中左半屏，旁边还有四分屏和六分屏。" /></a>
       </article>
       <article class="feature"><h3>把常用的分法留下来</h3>
@@ -65,13 +72,14 @@
         <a class="shot editor" href="assets/editor.png" aria-label="查看布局编辑器原图"><img src="assets/editor-preview.webp" loading="lazy" width="768" height="629" alt="Grid 布局编辑器里，「写作区」覆盖左侧两列，占屏幕宽度的三分之二。" /></a>
       </article>
     </div>
+    <p class="question">你最常把哪些窗口放在一起？<a href="support.html#feedback">说说你的用法</a></p>
   </section>
 </main>
 <footer class="site-footer">
   <div class="container">
     <p class="credits">Grid · 蒋志平</p>
     <nav class="footer-nav" aria-label="页脚">
-      <a href="support.html">使用帮助</a><a href="privacy.html">隐私政策</a>
+      <a href="support.html">使用帮助</a><a href="support.html#feedback">反馈</a><a href="privacy.html">隐私政策</a>
     </nav>
   </div>
 </footer>

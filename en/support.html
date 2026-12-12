@@ -15,8 +15,7 @@
   <meta property="og:url" content="https://grid.zpj.io/en/support.html">
   <meta property="og:image" content="https://grid.zpj.io/assets/palette.png">
   <link rel="icon" href="../assets/grid.png" type="image/png">
-  <link rel="stylesheet" href="../site.css">
-  <script src="../site.js" defer></script>
+  <link rel="stylesheet" href="../site.css?v=101">
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -31,13 +30,13 @@
 </header>
 <main id="main" class="container document">
     <header><p class="eyebrow">Grid for Mac</p><h1>Support</h1><p class="intro">Grid runs on Apple silicon and Intel Macs with macOS 13 or later. The app interface is in Simplified Chinese.</p>
-    <div class="contact"><p>Email the developer for help</p><a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a></div></header>
+    <div class="contact"><p><a href="#feedback">Report a problem or suggest a feature</a></p><a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a></div></header>
     <div class="prose">
       <section id="start">
         <h2>Install Grid</h2>
         <ol>
-          <li><a href="https://grid.zpj.io/downloads/Grid-1.0-macOS.zip" download>Download Grid 1.0</a> (ZIP, 1.6 MB). If your browser hasn’t unzipped the file, double-click it.</li>
-          <li>Drag Grid into Applications, then open it from there.</li>
+          <li><a href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download>Download Grid 1.0.1</a> (ZIP, 1.6 MB). If your browser hasn’t unzipped the file, double-click it.</li>
+          <li>Drag Grid into Applications and open it. If a Grid app already exists, <a href="#update">check its source first</a>.</li>
           <li>In Grid’s 通用 (General) tab, click 前往授权… (Grant Access). Follow the prompts to let Grid move windows. If you see Choose Apps, select only the apps whose windows you want Grid to arrange.</li>
         </ol>
         <p>No prompt? <a href="#access">Find the permission in System Settings</a>.</p>
@@ -45,11 +44,14 @@
       <section>
         <h2>Try a split view</h2>
         <p>Click a window. Hold Option (⌥) and Command (⌘) together and choose the left half in the palette near your pointer. The window moves left, leaving room for another on the right.</p>
+        <p>For more space, drag from the first tile to the middle one in the 3 × 1 grid. Release to fill the left two thirds.</p>
         <p>If the palette doesn’t open, right-click the grid icon in the menu bar, choose 设置… (Settings), and check your shortcut in 通用 (General).</p>
       </section>
-      <section>
-        <h2>How do I update Grid?</h2>
-        <p>Right-click the grid icon in the menu bar and quit the old version. Drag the new app into Applications and choose Replace if prompted. Reopen Grid. If macOS asks for permission again, follow the prompts.</p>
+      <section id="update">
+        <h2>How do I update to 1.0.1?</h2>
+        <p>Only replace an app you downloaded from <strong>grid.zpj.io</strong>. Other developers also make apps named Grid. If you’re unsure, cancel the replacement.</p>
+        <p>Right-click the grid icon in the menu bar and quit the old version. Drag the new app into Applications, choose Replace and reopen Grid. Grant access again if prompted.</p>
+        <p>Version 1.0.1 (December 12, 2026) fixes an issue that could remove some hidden custom layouts and reorder groups after a restart. You’ll need to recreate any layouts already lost.</p>
       </section>
       <section><h2>Can I use just the mouse?</h2><p>By default, click the grid icon in the menu bar to open the palette. You can also right-click it and choose 显示布局面板 (Show Layout Palette).</p></section>
       <section><h2>How do I put a window back?</h2><p>With that window active, open the palette and click the Restore arrow at the top right. Grid returns the window to its size and position at the start of this sequence of moves. After a restore, Grid remembers a new starting position the next time you arrange that window. Quitting Grid clears the history.</p></section>
@@ -60,6 +62,12 @@
         <p>Open System Settings → Privacy &amp; Security → Device Control and Data Access. Turn on Grid in the list. On earlier systems, look under Privacy &amp; Security → Accessibility.</p>
         <p>If you see System &amp; App Protection Override, follow the prompts to choose which apps Grid can access.</p>
         <p>To revoke access, turn off or remove Grid in the same settings. Grid will no longer be able to move other apps’ windows.</p>
+      </section>
+      <section id="feedback">
+        <h2>Send feedback</h2>
+        <p><a href="mailto:jiangzp.cs@icloud.com?subject=%5BGrid%5D%20Bug%20report&amp;body=Grid%20and%20macOS%20versions%0D%0A%0D%0AAffected%20app%20and%20number%20of%20displays%0D%0A%0D%0ASteps%20to%20reproduce%0D%0A%0D%0AWhat%20you%20expected%20and%20what%20happened%0D%0A">Report a problem</a> · <a href="mailto:jiangzp.cs@icloud.com?subject=%5BGrid%5D%20Feature%20idea&amp;body=What%20was%20I%20trying%20to%20do%20the%20last%20time%20I%20arranged%20my%20windows%3F%0D%0A%0D%0AWhich%20step%20took%20the%20most%20effort%2C%20and%20how%20often%20do%20I%20do%20it%3F%0D%0A">Suggest a feature</a></p>
+        <p>The links open an editable email draft. Leave out private documents, window titles and account details. If you don’t use a mail app, write to <a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a>.</p>
+        <p>You can also <a href="https://github.com/jiangzp/grid-site/issues">give public feedback on GitHub</a>. Check for an existing report first, then describe how to reproduce the problem or which steps you’d like to save.</p>
       </section>
     </div>
   </main>

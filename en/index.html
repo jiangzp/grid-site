@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Grid · Window manager for Mac</title>
-  <meta name="description" content="Pick a half, a third, or your own layout near the pointer. Grid moves and resizes the active Mac window. Try an interactive demo here.">
+  <title>Grid · Window Layouts for Mac</title>
+  <meta name="description" content="Hold ⌥⌘, then click or drag across a grid near your pointer to resize the active Mac window. Preview a layout, save it for later or restore the original size.">
   <meta name="theme-color" content="#f9faf7">
   <link rel="canonical" href="https://grid.zpj.io/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://grid.zpj.io/">
   <link rel="alternate" hreflang="en" href="https://grid.zpj.io/en/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Grid · Window manager for Mac">
-  <meta property="og:description" content="Pick a half, a third, or your own layout near the pointer. Grid moves and resizes the active Mac window. Try an interactive demo here.">
+  <meta property="og:title" content="Grid · Window Layouts for Mac">
+  <meta property="og:description" content="Hold ⌥⌘, then click or drag across a grid near your pointer to resize the active Mac window. Preview a layout, save it for later or restore the original size.">
   <meta property="og:url" content="https://grid.zpj.io/en/">
   <meta property="og:image" content="https://grid.zpj.io/assets/palette.png">
   <link rel="icon" href="../assets/grid.png" type="image/png">
-  <link rel="stylesheet" href="../site.css">
-  <script src="../site.js" defer></script>
+  <link rel="stylesheet" href="../site.css?v=101">
+  <script src="../site.js?v=101" defer></script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -25,7 +25,7 @@
     <a class="brand" href="./" aria-label="Grid home"><img src="../assets/grid.png" alt="" width="40" height="40">Grid</a>
     <nav class="site-nav" aria-label="Main navigation">
       <a href="support.html">Support</a>
-      <a class="lang" href=".././" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <a class="lang" href="../" hreflang="zh-Hans" lang="zh-Hans">中文</a>
     </nav>
   </div>
 </header>
@@ -33,32 +33,39 @@
   <section class="hero" aria-labelledby="headline">
     <div class="hero-copy">
       <p class="eyebrow">Window manager for macOS 13+</p>
-      <h1 id="headline">A place for<br>every window.</h1>
-      <p class="lede">Hold <kbd aria-label="Option and Command">⌥⌘</kbd> and pick a spot near your pointer. Grid moves and resizes the current window to make room for the rest of your work.</p>
+      <h1 id="headline">Drag to fit<br>your window.</h1>
+      <p class="lede">Hold <kbd aria-label="Option and Command">⌥⌘</kbd> and drag across two of the three tiles. Give your draft two thirds of the screen and leave room for notes.</p>
       <div class="actions">
-        <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0-macOS.zip" download>Download Grid 1.0 <span aria-hidden="true">↓</span></a>
+        <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download>Free download · 1.0.1 <span aria-hidden="true">↓</span></a>
         <a class="guide-link" href="support.html#start">Install guide</a>
       </div>
       <p class="interface-language">The app interface is in Simplified Chinese.</p>
     </div>
     <figure class="demo" aria-labelledby="demo-title">
-      <figcaption id="demo-title">Try a layout</figcaption>
+      <figcaption id="demo-title">Drag the left tile to the middle</figcaption>
       <div class="desktop" role="img" aria-label="Interactive example of a photo window on a desktop.">
         <div class="demo-window"><div class="window-title"><div class="traffic" aria-hidden="true"><i></i><i></i><i></i></div><span>Alpine lake.jpg</span></div><img src="../assets/alpine-lake.jpg" width="960" height="600" alt=""></div>
+        <div class="preview" aria-hidden="true" hidden></div>
       </div>
-      <div class="controls" role="group" aria-label="Choose a window layout">
-            <button type="button" data-position="left" aria-pressed="false" data-result="The photo window now fills the left half."><span aria-hidden="true" class="layout-icon left"></span>Left half</button>
-            <button type="button" data-position="right" aria-pressed="false" data-result="The photo window now fills the right third."><span aria-hidden="true" class="layout-icon right"></span>Right third</button>
-            <button type="button" data-position="fill" aria-pressed="false" data-result="The photo window now fills the demo desktop."><span aria-hidden="true" class="layout-icon fill"></span>Maximize</button>
+      <div class="tiles" role="group" aria-label="Click a tile or drag across adjacent tiles">
+        <button type="button" data-position="first" aria-pressed="false" data-result="left third">Left ⅓</button>
+        <button type="button" data-position="middle" aria-pressed="false" data-result="middle third">Middle ⅓</button>
+        <button type="button" data-position="right" aria-pressed="false" data-result="right third">Right ⅓</button>
       </div>
-      <p role="status" class="sr-only"></p>
+      <div class="controls" role="group" aria-label="Presets and restore">
+        <button type="button" data-position="left" aria-pressed="false" data-result="left half"><span aria-hidden="true" class="layout-icon left"></span>Left half</button>
+        <button type="button" data-position="wide" aria-pressed="false" data-result="left two thirds"><span aria-hidden="true" class="layout-icon wide"></span>Left ⅔</button>
+        <button type="button" data-position="fill" aria-pressed="false" data-result="full desktop"><span aria-hidden="true" class="layout-icon fill"></span>Maximize</button>
+        <button type="button" data-position="restore" aria-pressed="false" data-result="original position and size"><span aria-hidden="true" class="layout-icon restore"></span>Restore</button>
+      </div>
+      <p role="status" class="sr-only" data-end="right two thirds"></p>
     </figure>
   </section>
   <section class="features" aria-labelledby="how">
     <h2 id="how">How it works on your Mac</h2>
     <div class="feature-grid">
-      <article class="feature"><h3>See where the window will land</h3>
-        <p>Hold the shortcut and hover over the left half in the palette. A blue outline previews the new position. Click to move, or release the keys to cancel.</p>
+      <article class="feature"><h3>Preview first. Restore when you’re done.</h3>
+        <p>Hold the shortcut and hover over a tile to see a blue outline. Click to move the window or release the keys to cancel. To put it back, open the panel and click the restore arrow.</p>
         <a class="shot" href="../assets/palette.png" aria-label="Open the full-size palette screenshot"><img src="../assets/palette-preview.webp" loading="lazy" width="924" height="578" alt="The native Grid palette in Chinese, showing Finder with the left half selected." /></a>
       </article>
       <article class="feature"><h3>Save a layout that fits your work</h3>
@@ -66,13 +73,14 @@
         <a class="shot editor" href="../assets/editor.png" aria-label="Open the full-size editor screenshot"><img src="../assets/editor-preview.webp" loading="lazy" width="768" height="629" alt="The native layout editor in Chinese with the left two thirds selected for a writing window." /></a>
       </article>
     </div>
+    <p class="question">Which windows do you use side by side? <a href="support.html#feedback">Tell us how you work</a></p>
   </section>
 </main>
 <footer class="site-footer">
   <div class="container">
     <p class="credits">Grid · Zhiping Jiang</p>
     <nav class="footer-nav" aria-label="Footer">
-      <a href="support.html">Support</a><a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a><a href="support.html#feedback">Feedback</a><a href="privacy.html">Privacy</a>
     </nav>
   </div>
 </footer>
