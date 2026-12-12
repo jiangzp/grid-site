@@ -19,6 +19,7 @@ a { color: inherit; text-underline-offset: .22em; }
 a:hover { color: var(--accent); }
 :focus-visible { outline: 3px solid #177ea4; outline-offset: 4px; }
 img { display: block; max-width: 100%; }
+picture { display: contents; }
 button { font: inherit; }
 [hidden] { display: none !important; }
 .container { width: min(1320px, calc(100% - clamp(40px, 10vw, 164px))); margin-inline: auto; }

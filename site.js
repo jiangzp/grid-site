@@ -253,6 +253,8 @@ if (demo) {
     }))
   });
   if (Array.isArray(incoming?.demo?.windows)) {
+    // A translated page starts at the existing positions, without replaying the move.
+    for (const target of targets) target.style.transition = 'none';
     targets.forEach((target, i) => {
       const item = incoming.demo.windows[i];
       const [grid, start, end] = Array.isArray(item?.selection) ? item.selection : [];
@@ -261,6 +263,8 @@ if (demo) {
     });
     const index = incoming.demo.active;
     if (Number.isInteger(index) && targets[index]) select(targets[index]);
+    void demo.offsetWidth;
+    for (const target of targets) target.style.removeProperty('transition');
   }
   window.addEventListener('blur', cancel);
   window.addEventListener('keydown', event => { if (event.key === 'Escape') cancel(); });

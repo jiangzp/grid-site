@@ -21,9 +21,9 @@
   <meta property="og:image:alt" content="Grid with a mountain photo and journal side by side.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/grid.png" type="image/png">
-  <link rel="stylesheet" href="../site.css?v=106">
+  <link rel="stylesheet" href="../site.css?v=107">
   <link rel="stylesheet" href="../home.css?v=6">
-  <script src="../site.js?v=106" defer></script>
+  <script src="../site.js?v=107" defer></script>
 </head>
 <body class="home">
 <a href="#main" class="skip">Skip to content</a>
@@ -62,7 +62,7 @@
         </button>
         <button type="button" class="window photo" data-select="photo" aria-pressed="true" aria-label="Select the photo window">
           <span class="bar"><span class="traffic"><i></i><i></i><i></i></span><span>Alpine Lake.jpg</span></span>
-          <img src="../assets/alpine-lake.jpg" width="960" height="600" alt="" fetchpriority="high" draggable="false">
+          <picture><source type="image/avif" srcset="../assets/alpine-lake.avif"><img src="../assets/alpine-lake.jpg" width="960" height="600" alt="" fetchpriority="high" draggable="false"></picture>
         </button>
         <div class="preview" aria-hidden="true" hidden><span></span></div>
       </div>
@@ -163,7 +163,7 @@
           </div>
           <div class="landscape">
             <div class="dots"><i></i><i></i><i></i></div>
-            <img src="../assets/alpine-lake.jpg" width="960" height="600" alt="" loading="lazy">
+            <picture><source type="image/avif" srcset="../assets/alpine-lake.avif"><img src="../assets/alpine-lake.jpg" width="960" height="600" alt="" loading="lazy"></picture>
           </div>
           <span class="tag"><i></i>Writing</span>
         </div>
