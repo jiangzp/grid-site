@@ -21,17 +21,16 @@
   <meta property="og:image:alt" content="Grid 將湖景照片和旅行隨筆並排顯示。">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/grid.png" type="image/png">
-  <link rel="stylesheet" href="../site.css?v=105">
-  <link rel="stylesheet" href="../home.css?v=5">
-  <script src="../site.js?v=105" defer></script>
+  <link rel="stylesheet" href="../site.css?v=106">
+  <link rel="stylesheet" href="../home.css?v=6">
+  <script src="../site.js?v=106" defer></script>
 </head>
 <body class="home">
 <a href="#main" class="skip">跳到主要內容</a>
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="./" aria-label="Grid 首頁"><img src="../assets/grid.png" alt="" width="40" height="40">Grid</a>
+    <span class="brand"><img src="../assets/grid.png" alt="" width="40" height="40">Grid</span>
     <nav class="site-nav" aria-label="主要導覽">
-      <a href="support.html">使用說明</a>
       <details class="language">
         <summary aria-label="網站語言 · 繁體中文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>繁體中文<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg></summary>
         <div class="language-list">
@@ -123,18 +122,20 @@
     <div class="get-grid">
       <div class="actions">
         <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>免費下載 Grid</a>
-        <a class="guide-link" href="support.html#start">安裝指南<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <button type="button" class="guide-link" aria-controls="start" aria-expanded="false">如何安裝<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></button>
       </div>
       <p class="availability"><span>Grid 1.0.1 &nbsp;·&nbsp; macOS 13+</span> <span>App 僅提供簡體中文介面</span> <span><a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/c87553d920c0277694d06b1a95b02d161ea19d57/downloads/Grid-1.0.1-macOS.zip">備用下載</a></span></p>
+      <div class="install" id="start" hidden>
+        <ol><li>解壓縮後，把 Grid 拖到「應用程式」檔案夾。若已有同名的 App，請先確認它來自 grid.zpj.io。</li><li>打開 Grid，在「<span lang="zh-Hans">通用</span>」中按一下「<span lang="zh-Hans">前往授权…</span>」，依照提示允許 Grid 移動需要排列的視窗。</li><li>選取視窗，按住 ⌥⌘ 或按一下選單列的格線圖像。用右鍵按一下圖像就能查看目前的快速鍵。</li></ol>
+      </div>
     </div>
   </section>
   <section class="features container" aria-label="在 Mac 上使用 Grid">
     <article class="feature">
       <div class="words">
         <h2>就在游標旁。</h2>
-        <p>選取視窗，按住 <kbd aria-label="Option 和 Command">⌥⌘</kbd>，游標旁就會出現格線。</p>
-        <p>指向一格預覽位置，按一下就定位。</p>
-        <a href="support.html#first-layout">試試將兩個視窗並排<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <p>在 Mac 上選取照片，<span>按住 <kbd aria-label="Option 和 Command">⌥⌘</kbd>，</span>格線就出現在游標旁。</p>
+        <p>拖曳選取三欄中的左邊兩格，讓照片鋪開。再選取隨筆，按一下最右邊那格。</p>
       </div>
       <div class="key-scene" role="img" aria-label="按住 Option 和 Command，格線就會出現在游標旁。">
         <div class="keys" aria-hidden="true">
@@ -149,33 +150,47 @@
     </article>
     <article class="feature">
       <div class="words">
-        <h2>喜歡的比例，<br>留給下次。</h2>
-        <p>兩欄寫作，一欄查資料。把左邊兩欄存成「寫作區」，下次按一下就好。</p>
-        <a href="mac-three-windows.html">看看怎麼排下三個視窗<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <h2>給文字，<br>多留一格。</h2>
+        <p>一句話，慢慢寫成了一段。</p>
+        <p>在佈局編輯器裡，把左邊兩欄存為<span>「寫作區」。</span>下次選取隨筆，按一下就好。</p>
       </div>
-      <div class="proportion" role="img" aria-label="寫作區佔左邊兩欄，右邊一欄留給參考資料。">
+      <div class="proportion" role="img" aria-label="左邊兩欄留給隨筆，右邊一欄依然看得見湖與山。">
         <div class="sketch" aria-hidden="true">
           <div class="sheet">
             <div class="dots"><i></i><i></i><i></i></div>
-            <div class="lines"></div>
-            <span class="tag">寫作區</span>
+            <b>湖畔的早晨</b>
+            <div class="verse">光落在山尖，<br>又滑向湖面。<br>風還沒來。<br>一座山，變成了兩座。<i></i></div>
           </div>
-          <div class="spare"></div>
+          <div class="landscape">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <img src="../assets/alpine-lake.jpg" width="960" height="600" alt="" loading="lazy">
+          </div>
+          <span class="tag"><i></i>寫作區</span>
         </div>
       </div>
     </article>
   </section>
-  <aside class="closing container">
-    <h2>你平常怎麼分配螢幕空間？</h2>
-    <a href="support.html#feedback">分享你的用法<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-  </aside>
+  <section class="closing">
+    <h2>換你的桌面了。</h2>
+    <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>免費下載 Grid</a>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="container">
-    <p class="credits">Grid · 蔣志平</p>
-    <nav class="footer-nav" aria-label="頁尾導覽">
-      <a href="support.html">使用說明</a><a href="support.html#feedback">意見回饋</a><a href="privacy.html">隱私權政策</a>
-    </nav>
+    <span class="credits">Grid for Mac</span>
+    <div class="footer-nav">
+      <button type="button" aria-controls="feedback" aria-expanded="false">意見回饋</button>
+      <button type="button" aria-controls="privacy" aria-expanded="false">隱私權政策</button>
+    </div>
+  </div>
+  <div id="feedback" class="more" hidden>
+    <p>遇到問題，或想試試新的配置？歡迎來信，或在 GitHub 公開回報。請勿附上私人資訊。</p>
+    <p><a href="mailto:jiangzp.cs@icloud.com?subject=%5BGrid%5D">寫信</a> &nbsp;·&nbsp; <a href="https://github.com/jiangzp/grid-site/issues/new/choose" target="_blank" rel="noopener noreferrer">在 GitHub 回報</a></p>
+  </div>
+  <div id="privacy" class="more" hidden>
+    <p class="intro">Grid 在你的 Mac 上排列視窗，不需要註冊帳號。App 不含廣告，也不會分析你的使用情形。</p>
+    <section><h2>視窗取用權限與快速鍵</h2><p>Grid 會辨識最前方的 App，讀取目前視窗的位置和大小，再依照你選取的區域調整視窗。你可以用全域快速鍵打開面板。Grid 不會錄製螢幕、儲存你輸入的文字，或將視窗和鍵盤資料傳送給開發者。</p></section><section><h2>偏好設定與還原記錄</h2><p>快速鍵、佈局和面板設定都儲存在這部 Mac 上。為了讓你還原視窗，Grid 會在記憶體中暫存視窗原本的位置和大小。結束 Grid 後，這些記錄就會清除。</p></section><section><h2>聯絡開發者</h2><p>如果你來信詢問，開發者會收到你的電子郵件地址和信件內容，用來回覆你的問題。你可以寫信到本頁的電子郵件地址，要求刪除相關往來信件。</p><p>你在 GitHub 上回報的問題和留言會公開顯示，請勿填寫私人資訊。</p></section><section><h2>瀏覽本網站</h2><p>切換語言時，目前的分頁會暫存範例視窗的位置與大小或教學進度。新頁面讀取後就會清除這些資料，不會上傳。</p><p>本網站架設於 GitHub Pages。基於安全考量，GitHub 會記錄訪客的 IP 位址。本站沒有加入流量分析或廣告追蹤工具。<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">瞭解 GitHub Pages 如何收集資料（英文）</a>。</p></section>
+    <section><p>如有隱私權相關問題，請聯絡蔣志平</p><a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a></section>
   </div>
 </footer>
 </body>

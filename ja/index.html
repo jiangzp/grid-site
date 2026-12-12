@@ -21,17 +21,16 @@
   <meta property="og:image:alt" content="Grid で山と湖の写真と旅のノートを左右に並べた画面">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/grid.png" type="image/png">
-  <link rel="stylesheet" href="../site.css?v=105">
-  <link rel="stylesheet" href="../home.css?v=5">
-  <script src="../site.js?v=105" defer></script>
+  <link rel="stylesheet" href="../site.css?v=106">
+  <link rel="stylesheet" href="../home.css?v=6">
+  <script src="../site.js?v=106" defer></script>
 </head>
 <body class="home">
 <a href="#main" class="skip">本文へ移動</a>
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="./" aria-label="Grid ホーム"><img src="../assets/grid.png" alt="" width="40" height="40">Grid</a>
+    <span class="brand"><img src="../assets/grid.png" alt="" width="40" height="40">Grid</span>
     <nav class="site-nav" aria-label="メインナビゲーション">
-      <a href="support.html">サポート</a>
       <details class="language">
         <summary aria-label="表示言語 · 日本語"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>日本語<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg></summary>
         <div class="language-list">
@@ -123,18 +122,20 @@
     <div class="get-grid">
       <div class="actions">
         <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Mac 版をダウンロード</a>
-        <a class="guide-link" href="support.html#start">設定ガイド<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <button type="button" class="guide-link" aria-controls="start" aria-expanded="false">設定方法<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></button>
       </div>
       <p class="availability"><span>Grid 1.0.1 &nbsp;·&nbsp; macOS 13+</span> <span>アプリは簡体字中国語のみ</span> <span><a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/c87553d920c0277694d06b1a95b02d161ea19d57/downloads/Grid-1.0.1-macOS.zip">予備リンク</a></span></p>
+      <div class="install" id="start" hidden>
+        <ol><li>ZIP を展開し、Grid を「アプリケーション」にドラッグします。同名のアプリがあれば、入手先が grid.zpj.io か確認してください。</li><li>Grid を開き、「<span lang="zh-Hans">通用</span>」（一般）で「<span lang="zh-Hans">前往授权…</span>」（アクセスを許可）をクリック。案内に従ってウインドウの操作を許可します。</li><li>ウインドウを選び、⌥⌘ を押したままにするか、メニューバーのグリッドをクリック。右クリックで現在のショートカットを確認できます。</li></ol>
+      </div>
     </div>
   </section>
   <section class="features container" aria-label="Mac での Grid の使い方">
     <article class="feature">
       <div class="words">
         <h2>ポインタのそばに。</h2>
-        <p>ウインドウを選んで <kbd aria-label="Option と Command">⌥⌘</kbd> を押したままにすると、小さなグリッドが現れます。</p>
-        <p>マスにポインタを合わせて位置を確認し、クリックで配置します。</p>
-        <a href="support.html#first-layout">2つのウインドウを左右に並べる<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <p>Mac で写真を選んで <kbd aria-label="Option と Command">⌥⌘</kbd> を押したままにすると、ポインタの横にグリッドが現れます。</p>
+        <p>左から2マスをドラッグして、写真を画面の3分の2に。次にノートを選んで、右端のマスをクリック。</p>
       </div>
       <div class="key-scene" role="img" aria-label="Option と Command を押している間、ポインタのそばにグリッドが表示されます。">
         <div class="keys" aria-hidden="true">
@@ -149,33 +150,50 @@
     </article>
     <article class="feature">
       <div class="words">
-        <h2>好きな配置を、<br>次もすぐに。</h2>
-        <p>原稿に2列、資料に1列。レイアウトの編集画面で左の2列を選び、「執筆用」と名付けて保存。次からはワンクリックです。</p>
-        <a href="mac-three-windows.html">3つのウインドウを並べる<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <h2>今度は、文章を<br>ゆったりと。</h2>
+        <p>一行が、いつしか一段落に。ノートをもう少し広げてみましょう。</p>
+        <p>レイアウトの編集画面で左の2列を<span>「執筆用」</span>として保存。次からはノートを選んで、ワンクリックです。</p>
       </div>
-      <div class="proportion" role="img" aria-label="左の2列が「執筆用」のスペース。右の1列に資料を置けます。">
+      <div class="proportion" role="img" aria-label="左の2列はノートに。右の1列には山と湖の写真が見えています。">
         <div class="sketch" aria-hidden="true">
           <div class="sheet">
             <div class="dots"><i></i><i></i><i></i></div>
-            <div class="lines"></div>
-            <span class="tag">執筆用</span>
+            <b>湖畔の朝</b>
+            <div class="verse">峰に朝の光。<br>やがて湖にも。<br>風はまだ吹かない。<br>山がふたつになった。<i></i></div>
           </div>
-          <div class="spare"></div>
+          <div class="landscape">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <img src="../assets/alpine-lake.jpg" width="960" height="600" alt="" loading="lazy">
+          </div>
+          <span class="tag"><i></i>執筆用</span>
         </div>
       </div>
     </article>
   </section>
-  <aside class="closing container">
-    <h2>いつも、どう並べていますか？</h2>
-    <a href="support.html#feedback">Grid の使い方を教えてください<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-  </aside>
+  <section class="closing">
+    <h2>あなたの Mac でも。</h2>
+    <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Mac 版をダウンロード</a>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="container">
-    <p class="credits">Grid · Zhiping Jiang</p>
-    <nav class="footer-nav" aria-label="フッター">
-      <a href="support.html">サポート</a><a href="support.html#feedback">フィードバック</a><a href="privacy.html">プライバシー</a>
-    </nav>
+    <span class="credits">Grid for Mac</span>
+    <div class="footer-nav">
+      <button type="button" aria-controls="feedback" aria-expanded="false">ご意見</button>
+      <button type="button" aria-controls="privacy" aria-expanded="false">プライバシー</button>
+    </div>
+  </div>
+  <div id="feedback" class="more" hidden>
+    <p>お困りのことや、試してみたい配置があれば、メールまたは GitHub の公開フォームでお知らせください。個人情報は記入しないでください。</p>
+    <p><a href="mailto:jiangzp.cs@icloud.com?subject=%5BGrid%5D">メールを書く</a> &nbsp;·&nbsp; <a href="https://github.com/jiangzp/grid-site/issues/new/choose" target="_blank" rel="noopener noreferrer">GitHub で報告する</a></p>
+  </div>
+  <div id="privacy" class="more" hidden>
+    <p class="intro">Grid はお使いの Mac 上でウインドウを配置します。アカウント登録は不要です。アプリに広告や利用状況の分析機能はありません。</p>
+    <section><h2>ウインドウへのアクセスとショートカット</h2><p>Grid は最前面のアプリを特定し、現在のウインドウの位置とサイズを読み取って、選択した範囲に合わせます。パネルを開くために、ほかのアプリの使用中も有効なキーボードショートカットを使います。画面の収録や入力したテキストの保存は行いません。ウインドウやキーボードのデータを開発者に送信することもありません。</p></section>
+      <section><h2>設定と復元履歴</h2><p>ショートカット、レイアウト、パネルのサイズなどの設定は、お使いの Mac に保存されます。復元に使うウインドウの元の位置とサイズは、Grid の起動中だけメモリに保持されます。Grid を終了すると履歴は消えます。</p></section>
+      <section><h2>サポートへのお問い合わせ</h2><p>メールでお問い合わせいただくと、開発者は返信のためにメールアドレスとお送りいただいた内容を受け取ります。やり取りしたメールの削除をご希望の場合は、このページのメールアドレスまでご連絡ください。</p><p>GitHub に投稿した Issue とコメントは公開されます。個人情報は記載しないでください。</p></section>
+      <section><h2>このサイトへのアクセス</h2><p>言語を切り替えると、デモのウインドウ配置やガイドの進み具合が現在のタブに一時保存されます。次のページで読み込むと同時に削除され、外部には送信されません。</p><p>このサイトは GitHub Pages で公開しています。GitHub はセキュリティ上の目的で訪問者の IP アドレスを記録します。このサイトではアクセス解析や広告用の追跡ツールを追加していません。詳しくは、<a href="https://docs.github.com/ja/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages のデータ収集についての説明</a>をご覧ください。</p></section>
+    <section><p>プライバシーに関するお問い合わせ（Zhiping Jiang）</p><a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a></section>
   </div>
 </footer>
 </body>

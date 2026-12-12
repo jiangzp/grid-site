@@ -21,17 +21,16 @@
   <meta property="og:image:alt" content="Grid with a mountain photo and journal side by side.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/grid.png" type="image/png">
-  <link rel="stylesheet" href="../site.css?v=105">
-  <link rel="stylesheet" href="../home.css?v=5">
-  <script src="../site.js?v=105" defer></script>
+  <link rel="stylesheet" href="../site.css?v=106">
+  <link rel="stylesheet" href="../home.css?v=6">
+  <script src="../site.js?v=106" defer></script>
 </head>
 <body class="home">
 <a href="#main" class="skip">Skip to content</a>
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="./" aria-label="Grid home"><img src="../assets/grid.png" alt="" width="40" height="40">Grid</a>
+    <span class="brand"><img src="../assets/grid.png" alt="" width="40" height="40">Grid</span>
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="support.html">Support</a>
       <details class="language">
         <summary aria-label="Website language · English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>English<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg></summary>
         <div class="language-list">
@@ -48,7 +47,7 @@
   <section class="hero" aria-labelledby="headline">
     <div class="hero-copy">
       <h1 id="headline">Room for <em>both.</em></h1>
-      <p class="lede"><span>Select a window. </span><span>Click a tile to move it or drag across tiles to resize.</span></p>
+      <p class="lede"><span>Select a window.</span> <span>Click a tile to move it or drag across tiles to resize.</span></p>
     </div>
     <figure class="demo" id="demo-title" aria-labelledby="demo-hint">
       <div class="desktop" role="group" aria-label="Example desktop">
@@ -123,18 +122,20 @@
     <div class="get-grid">
       <div class="actions">
         <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Download for Mac</a>
-        <a class="guide-link" href="support.html#start">Setup guide<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <button type="button" class="guide-link" aria-controls="start" aria-expanded="false">How to install<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></button>
       </div>
       <p class="availability"><span>Grid 1.0.1 &nbsp;·&nbsp; macOS 13+</span> <span>App in Simplified Chinese</span> <span><a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/c87553d920c0277694d06b1a95b02d161ea19d57/downloads/Grid-1.0.1-macOS.zip">Mirror</a></span></p>
+      <div class="install" id="start" hidden>
+        <ol><li>Unzip Grid and drag it to Applications. If an app called Grid is already there, check that it came from grid.zpj.io first.</li><li>Open Grid. Under <span lang="zh-Hans">通用</span> (General), click <span lang="zh-Hans">前往授权…</span> (Grant Access). Follow the prompts to let Grid arrange your windows.</li><li>Select a window and hold ⌥⌘ or click the grid in the menu bar. Right-click the icon to check your current shortcut.</li></ol>
+      </div>
     </div>
   </section>
   <section class="features container" aria-label="Using Grid on your Mac">
     <article class="feature">
       <div class="words">
         <h2>Right by your pointer.</h2>
-        <p>Select a window and hold <kbd aria-label="Option and Command">⌥⌘</kbd>. A small grid appears beside your pointer.</p>
-        <p>Hover to preview a spot. Click to put your window there.</p>
-        <a href="support.html#first-layout">Try two windows side by side<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <p>On your Mac, select the photo and hold <kbd aria-label="Option and Command">⌥⌘</kbd>. A little grid appears beside your pointer.</p>
+        <p>Drag across the first two tiles to give the view two thirds of the screen. Select your notes and click the last tile.</p>
       </div>
       <div class="key-scene" role="img" aria-label="The grid appears beside the pointer while Option and Command are held.">
         <div class="keys" aria-hidden="true">
@@ -149,33 +150,47 @@
     </article>
     <article class="feature">
       <div class="words">
-        <h2>Save your favorite split.</h2>
-        <p>Two columns for your draft, one for your sources. Draw the space for your draft in the editor and call it Writing. Next time, it’s a click away.</p>
-        <a href="mac-three-windows.html">Make space for a third window<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <h2>More room<br> for the words.</h2>
+        <p>A line becomes a paragraph. Give it a little more space.</p>
+        <p>Save the two left columns as “Writing” in the layout editor. Next time, select your notes and click once.</p>
       </div>
-      <div class="proportion" role="img" aria-label="Writing occupies the first two columns. The third is free for reference material.">
+      <div class="proportion" role="img" aria-label="Notes fill the left two thirds of the screen, with the lake still in view on the right.">
         <div class="sketch" aria-hidden="true">
           <div class="sheet">
             <div class="dots"><i></i><i></i><i></i></div>
-            <div class="lines"></div>
-            <span class="tag">Writing</span>
+            <b>By the lake</b>
+            <div class="verse">First light on the peaks.<br>Then on the water.<br>Before the first breeze, every mountain had a twin.<i></i></div>
           </div>
-          <div class="spare"></div>
+          <div class="landscape">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <img src="../assets/alpine-lake.jpg" width="960" height="600" alt="" loading="lazy">
+          </div>
+          <span class="tag"><i></i>Writing</span>
         </div>
       </div>
     </article>
   </section>
-  <aside class="closing container">
-    <h2>What’s on your screen?</h2>
-    <a href="support.html#feedback">Tell us how you use Grid<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-  </aside>
+  <section class="closing">
+    <h2>Try it on your Mac.</h2>
+    <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Download for Mac</a>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="container">
-    <p class="credits">Grid · Zhiping Jiang</p>
-    <nav class="footer-nav" aria-label="Footer">
-      <a href="support.html">Support</a><a href="support.html#feedback">Feedback</a><a href="privacy.html">Privacy</a>
-    </nav>
+    <span class="credits">Grid for Mac</span>
+    <div class="footer-nav">
+      <button type="button" aria-controls="feedback" aria-expanded="false">Feedback</button>
+      <button type="button" aria-controls="privacy" aria-expanded="false">Privacy</button>
+    </div>
+  </div>
+  <div id="feedback" class="more" hidden>
+    <p>Something not working, or have a layout in mind? Send an email or open a public GitHub issue. Please leave out personal information.</p>
+    <p><a href="mailto:jiangzp.cs@icloud.com?subject=%5BGrid%5D">Email</a> &nbsp;·&nbsp; <a href="https://github.com/jiangzp/grid-site/issues/new/choose" target="_blank" rel="noopener noreferrer">Open a GitHub issue</a></p>
+  </div>
+  <div id="privacy" class="more" hidden>
+    <p class="intro">Grid arranges windows on your Mac. No account is required, and the app includes no advertising or usage analytics.</p>
+    <section><h2>Window access and shortcuts</h2><p>Grid identifies the frontmost app, reads the current window’s position and size, and adjusts it to the selected area. A global shortcut opens the palette. Grid does not record the screen, store the text you type, or send window or keyboard data to the developer.</p></section><section><h2>Preferences and restore history</h2><p>Your shortcut, layouts and palette preferences are stored on your Mac. Grid keeps original window positions and sizes in memory for restoring windows. Quitting the app clears that history.</p></section><section><h2>Contacting support</h2><p>If you email support, the developer receives your address and the information you share to respond to your request. Use the email address on this page to request deletion of that correspondence.</p><p>Issues and comments you post on GitHub are public. Leave out private information.</p></section><section><h2>Visiting this website</h2><p>When you switch languages, this tab briefly stores the demo window layout or tutorial step. The next page clears that data as it reads it. It stays on your device.</p><p>This site is hosted on GitHub Pages. GitHub logs visitor IP addresses for security. This site adds no analytics or advertising trackers. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a>.</p></section>
+    <section><p>Contact Zhiping Jiang about privacy</p><a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a></section>
   </div>
 </footer>
 </body>

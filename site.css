@@ -1,13 +1,13 @@
 :root {
   color-scheme: light;
-  --paper: #f9faf7;
-  --ink: #162c35;
-  --muted: #475e65;
-  --line: #d4dcd6;
-  --accent: #116485;
-  --desk: #173c52;
-  --snow: #e2f3ef;
-  font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif;
+  --paper: #fff;
+  --ink: #18243b;
+  --muted: #505f75;
+  --line: #dbe3ec;
+  --accent: #1264d0;
+  --desk: linear-gradient(125deg,#afd9ff,#ace7df);
+  --snow: #e8f4ff;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif;
   color: var(--ink);
   background: var(--paper);
   -webkit-font-smoothing: antialiased;
@@ -24,10 +24,10 @@ button { font: inherit; }
 .container { width: min(1320px, calc(100% - clamp(40px, 10vw, 164px))); margin-inline: auto; }
 .skip { position: fixed; top: -100px; left: 20px; z-index: 10; background: white; padding: 12px; }
 .skip:focus { top: 8px; }
-.site-header { border-bottom: 1px solid var(--line); }
+.site-header { color:#455773; }
 .site-header .container, .site-footer .container { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .site-header .container { min-height: 80px; }
-.brand { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-size: 28px; font-weight: 670; letter-spacing: -.065em; text-decoration: none; line-height: 1; }
+.brand { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-size: 25px; font-weight: 670; letter-spacing: -.05em; text-decoration: none; line-height: 1; }
 .brand img { width: 40px; height: 40px; margin-left: -3px; }
 .site-nav, .footer-nav { display: flex; align-items: center; gap: clamp(15px, 2.5vw, 34px); }
 .site-nav a, .footer-nav a { text-decoration: none; font-weight: 520; font-size: 14px; padding-block: 10px; }

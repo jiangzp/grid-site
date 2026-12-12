@@ -44,6 +44,27 @@ if (language) {
   window.addEventListener('pagehide', () => { language.open = false; });
 }
 
+// Keep the visitor on the demo while reading setup, feedback or privacy details.
+const setOpen = (button, open) => {
+  const section = document.getElementById(button.getAttribute('aria-controls'));
+  button.setAttribute('aria-expanded', String(open));
+  section.hidden = !open;
+};
+for (const button of document.querySelectorAll('.home button[aria-controls]')) {
+  const section = document.getElementById(button.getAttribute('aria-controls'));
+  if (location.hash === '#' + section.id) setOpen(button, true);
+  button.addEventListener('click', () => {
+    const open = section.hidden;
+    const previous = button.parentElement.querySelector('button[aria-expanded=true]');
+    if (open && previous) setOpen(previous, false);
+    setOpen(button, open);
+    if (open) {
+      const visible = section.offsetHeight > window.innerHeight - 80 ? section.firstElementChild : section;
+      visible.scrollIntoView({block:'nearest'});
+    }
+  });
+}
+
 const demo = document.querySelector('.demo');
 if (demo) {
   const preview = demo.querySelector('.preview');
