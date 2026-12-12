@@ -3,22 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Grid · Window Layouts for Mac</title>
-  <meta name="description" content="Hold ⌥⌘, then click or drag across a grid near your pointer to resize the active Mac window. Preview a layout, save it for later or restore the original size.">
-  <meta name="theme-color" content="#f9faf7">
+  <title>Grid · Window Layouts for Mac — Room for both.</title>
+  <meta name="description" content="A photo on the left, your draft on the right. Drag across a little grid by your pointer to arrange Mac windows. Try it here, then download Grid for free.">
+  <meta name="theme-color" content="#fbfcff">
   <link rel="canonical" href="https://grid.zpj.io/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://grid.zpj.io/">
   <link rel="alternate" hreflang="en" href="https://grid.zpj.io/en/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Grid · Window Layouts for Mac">
-  <meta property="og:description" content="Hold ⌥⌘, then click or drag across a grid near your pointer to resize the active Mac window. Preview a layout, save it for later or restore the original size.">
+  <meta property="og:title" content="Grid · Window Layouts for Mac — Room for both.">
+  <meta property="og:description" content="A photo on the left, your draft on the right. Drag across a little grid by your pointer to arrange Mac windows. Try it here, then download Grid for free.">
   <meta property="og:url" content="https://grid.zpj.io/en/">
-  <meta property="og:image" content="https://grid.zpj.io/assets/palette.png">
+  <meta property="og:image" content="https://grid.zpj.io/assets/grid-preview-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Grid with a mountain photo and journal side by side.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/grid.png" type="image/png">
-  <link rel="stylesheet" href="../site.css?v=101">
+  <link rel="stylesheet" href="../site.css?v=102">
+  <link rel="stylesheet" href="../home.css?v=1">
   <script src="../site.js?v=101" defer></script>
 </head>
-<body>
+<body class="home">
 <a href="#main" class="skip">Skip to content</a>
 <header class="site-header">
   <div class="container">
@@ -29,53 +34,74 @@
     </nav>
   </div>
 </header>
-<main id="main" class="container">
+<main id="main">
   <section class="hero" aria-labelledby="headline">
     <div class="hero-copy">
-      <p class="eyebrow">Window manager for macOS 13+</p>
-      <h1 id="headline">Drag to fit<br>your window.</h1>
-      <p class="lede">Hold <kbd aria-label="Option and Command">⌥⌘</kbd> and drag across two of the three tiles. Give your draft two thirds of the screen and leave room for notes.</p>
+      <h1 id="headline">Room for <em>both.</em></h1>
+      <p class="lede"><span>Photo on the left. Notes on the right.</span> <span>Drag across the grid to size a window.</span></p>
       <div class="actions">
-        <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download>Free download · 1.0.1 <span aria-hidden="true">↓</span></a>
-        <a class="guide-link" href="support.html#start">Install &amp; mirror</a>
+        <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Download for Mac</a>
+        <a class="guide-link" href="support.html#start">Setup guide<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
       </div>
-      <p class="interface-language">The app interface is in Simplified Chinese.</p>
+      <p class="availability"><span>Grid 1.0.1 &nbsp;·&nbsp; macOS 13+</span> <span>&nbsp;·&nbsp; App in Simplified Chinese</span></p>
     </div>
-    <figure class="demo" aria-labelledby="demo-title">
-      <figcaption id="demo-title">Drag the left tile to the middle</figcaption>
-      <div class="desktop" role="img" aria-label="Interactive example of a photo window on a desktop.">
-        <div class="demo-window"><div class="window-title"><div class="traffic" aria-hidden="true"><i></i><i></i><i></i></div><span>Alpine lake.jpg</span></div><img src="../assets/alpine-lake.jpg" width="960" height="600" alt=""></div>
+    <figure class="demo" id="demo-title" aria-labelledby="demo-hint">
+      <div class="desktop" role="img" aria-label="Try moving the lake photo. The journal stays in place on the right.">
+        <div class="journal" aria-hidden="true">
+          <div class="window-title"><div class="traffic"><i></i><i></i><i></i></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5 3-3 4 4-3 3M4 20l5-1L21 7l-4-4L5 15Z"/><path d="M12 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/></svg></div>
+          <div class="page">
+            <small>FIELD NOTES　/　SEPTEMBER</small>
+            <b>By the lake</b>
+            <p>First light on the peaks. Then on the water.</p>
+            <p>Before the first breeze, every mountain had a twin.<i></i></p>
+          </div>
+        </div>
+        <div class="demo-window">
+          <div class="window-title" aria-hidden="true"><div class="traffic"><i></i><i></i><i></i></div><span>Alpine Lake.jpg</span></div>
+          <img src="../assets/alpine-lake.jpg" width="960" height="600" alt="" fetchpriority="high">
+        </div>
         <div class="preview" aria-hidden="true" hidden></div>
       </div>
-      <div class="tiles" role="group" aria-label="Click a tile or drag across adjacent tiles">
-        <button type="button" data-position="first" aria-pressed="false" data-result="left third">Left ⅓</button>
-        <button type="button" data-position="middle" aria-pressed="false" data-result="middle third">Middle ⅓</button>
-        <button type="button" data-position="right" aria-pressed="false" data-result="right third">Right ⅓</button>
+      <div class="picker">
+        <div class="tiles" role="group" aria-label="Click a tile or drag across two">
+          <button type="button" data-position="first" aria-pressed="false" aria-label="Left third" title="Left third" data-result="Left third"><i></i></button>
+          <button type="button" data-position="middle" aria-pressed="false" aria-label="Middle third" title="Middle third" data-result="Middle third"><i></i></button>
+          <button type="button" data-position="right" aria-pressed="false" aria-label="Right third" title="Right third" data-result="Right third"><i></i></button>
+        </div>
+        <div class="controls" role="group" aria-label="Presets and restore">
+          <button type="button" data-position="left" aria-pressed="false" aria-label="Left half" title="Left half" data-result="Left half"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M5 7h5v10H5z" fill="currentColor" stroke="none"/></svg></button>
+          <button type="button" data-position="wide" aria-pressed="false" aria-label="Left two thirds" title="Left two thirds" data-result="Left two thirds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M5 7h9v10H5z" fill="currentColor" stroke="none"/></svg></button>
+          <button type="button" data-position="fill" aria-pressed="false" aria-label="Maximize" title="Maximize" data-result="Maximize"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m0-5 6 6m5 10h5v-5m0 5-6-6M15 4h5v5m0-5-6 6M9 20H4v-5m0 5 6-6"/></svg></button>
+          <button type="button" data-position="restore" aria-pressed="false" aria-label="Restore" title="Restore" data-result="Restore"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5-5 5 5 5M4 10h10a6 6 0 0 1 6 6v2"/></svg></button>
+        </div>
       </div>
-      <div class="controls" role="group" aria-label="Presets and restore">
-        <button type="button" data-position="left" aria-pressed="false" data-result="left half"><span aria-hidden="true" class="layout-icon left"></span>Left half</button>
-        <button type="button" data-position="wide" aria-pressed="false" data-result="left two thirds"><span aria-hidden="true" class="layout-icon wide"></span>Left ⅔</button>
-        <button type="button" data-position="fill" aria-pressed="false" data-result="full desktop"><span aria-hidden="true" class="layout-icon fill"></span>Maximize</button>
-        <button type="button" data-position="restore" aria-pressed="false" data-result="original position and size"><span aria-hidden="true" class="layout-icon restore"></span>Restore</button>
-      </div>
-      <p role="status" class="sr-only" data-end="right two thirds"></p>
+      <figcaption id="demo-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3 20 10 13 12l-3 8Z" fill="currentColor"/><path d="m12 12 6 7"/></svg>Drag across two tiles to give the photo more room.</figcaption>
+      <p role="status" class="sr-only" data-end="Right two thirds"></p>
     </figure>
   </section>
-  <section class="features" aria-labelledby="how">
-    <h2 id="how">How it works on your Mac</h2>
-    <div class="feature-grid">
-      <article class="feature"><h3>Preview first. Restore when you’re done.</h3>
-        <p>Hold the shortcut and hover over a tile to see a blue outline. Click to move the window or release the keys to cancel. To put it back, open the panel and click the restore arrow.</p>
-        <a class="shot" href="../assets/palette.png" aria-label="Open the full-size palette screenshot"><img src="../assets/palette-preview.webp" loading="lazy" width="924" height="578" alt="The native Grid palette in Chinese, showing Finder with the left half selected." /></a>
-      </article>
-      <article class="feature"><h3>Save a layout that fits your work</h3>
-        <p>Want more space for a draft? Select the left two columns of a three-column grid, name it, and save. Next time, pick that spot from the palette.</p>
-        <a class="shot editor" href="../assets/editor.png" aria-label="Open the full-size editor screenshot"><img src="../assets/editor-preview.webp" loading="lazy" width="768" height="629" alt="The native layout editor in Chinese with the left two thirds selected for a writing window." /></a>
-      </article>
-    </div>
-    <p class="question">Need a third window? <a href="mac-three-windows.html">Stack two windows on the right</a></p>
-    <p class="question">Which windows do you use side by side? <a href="support.html#feedback">Tell us how you work</a></p>
+  <section class="features container" aria-label="Using Grid on your Mac">
+    <article class="feature">
+      <div class="words">
+        <h2>A layout at your fingertips.</h2>
+        <p>Hold <kbd aria-label="Option and Command">⌥⌘</kbd> to bring up Grid. Hover to preview a spot, click to take it, or drag across a few tiles for more room.</p>
+        <p>Enlarge a photo for a closer look. Click Restore to put it right back where it was.</p>
+        <a href="support.html#first-layout">Try two windows side by side<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <a class="shot" href="../assets/palette.png" aria-label="Open the full-size palette screenshot"><img src="../assets/palette-preview.webp" loading="lazy" width="924" height="578" alt="The native Grid palette in Chinese, showing Finder with the left half selected." /></a>
+    </article>
+    <article class="feature">
+      <div class="words">
+        <h2>Make it yours.</h2>
+        <p>Two columns for your draft, one for your sources. Draw the space for your draft in the editor and call it Writing. Next time, it’s a click away.</p>
+        <a href="mac-three-windows.html">Make space for a third window<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <a class="shot editor" href="../assets/editor.png" aria-label="Open the full-size editor screenshot"><img src="../assets/editor-preview.webp" loading="lazy" width="768" height="629" alt="The native layout editor in Chinese with the left two thirds selected for a writing window." /></a>
+    </article>
   </section>
+  <aside class="closing container">
+    <h2>What’s on your screen?</h2>
+    <a href="support.html#feedback">Tell us how you use Grid<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+  </aside>
 </main>
 <footer class="site-footer">
   <div class="container">
