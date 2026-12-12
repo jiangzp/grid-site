@@ -43,11 +43,17 @@
         <details><summary>Check the ZIP’s SHA-256</summary><code>41219687a1b9547b48f44900f55ee60abfdce804658628e60a6e835a8c490c69</code></details>
         <p>No prompt? <a href="#access">Find the permission in System Settings</a>.</p>
       </section>
-      <section>
-        <h2>Try a split view</h2>
-        <p>Click a window. Hold Option (⌥) and Command (⌘) together and choose the left half in the palette near your pointer. The window moves left, leaving room for another on the right.</p>
-        <p>For more space, drag from the first tile to the middle one in the 3 × 1 grid. Release to fill the left two thirds.</p>
-        <p>If the palette doesn’t open, right-click the grid icon in the menu bar, choose 设置… (Settings), and check your shortcut in 通用 (General).</p>
+      <section id="first-layout">
+        <h2>Put a draft next to your notes</h2>
+        <ol>
+          <li>Click your draft. Hold Option (⌥) and Command (⌘) and drag from the first tile to the middle tile of the 3 × 1 grid. Release the mouse, then the keys. Your draft now fills the left two thirds.</li>
+          <li>Click your notes window. Hold the keys again and click the rightmost tile in the same grid.</li>
+          <li>To undo a move, select the window, open the palette and click the Restore arrow at the top right. Restore each window separately.</li>
+        </ol>
+        <details id="shortcut"><summary>Nothing happens when you hold ⌥⌘?</summary>
+          <p>Right-click the grid icon in the menu bar. Your current shortcut appears next to 显示布局面板 (Show Layout Palette). Change it in 设置… (Settings) → 通用 (General).</p>
+          <p>If SwiftWave Align was running when you first opened Grid and you had no saved shortcut, Grid chose Control (⌃) and Option (⌥) to avoid a conflict. Grid keeps your saved shortcut between sessions.</p>
+        </details>
       </section>
       <section id="update">
         <h2>How do I update to 1.0.1?</h2>
@@ -62,14 +68,14 @@
       <section id="access">
         <h2>How do I grant or revoke access?</h2>
         <p>Open System Settings → Privacy &amp; Security → Device Control and Data Access. Turn on Grid in the list. On earlier systems, look under Privacy &amp; Security → Accessibility.</p>
-        <p>If you see System &amp; App Protection Override, follow the prompts to choose which apps Grid can access.</p>
+        <p>If you see System &amp; App Protection Override, follow the prompts to choose which apps Grid can access. If some windows move and others don’t, check that you allowed the affected app.</p>
         <p>To revoke access, turn off or remove Grid in the same settings. Grid will no longer be able to move other apps’ windows.</p>
       </section>
       <section id="feedback">
         <h2>Send feedback</h2>
         <p><a href="mailto:jiangzp.cs@icloud.com?subject=%5BGrid%5D%20Bug%20report&amp;body=Grid%20and%20macOS%20versions%0D%0A%0D%0AAffected%20app%20and%20number%20of%20displays%0D%0A%0D%0ASteps%20to%20reproduce%0D%0A%0D%0AWhat%20you%20expected%20and%20what%20happened%0D%0A">Report a problem</a> · <a href="mailto:jiangzp.cs@icloud.com?subject=%5BGrid%5D%20Feature%20idea&amp;body=What%20was%20I%20trying%20to%20do%20the%20last%20time%20I%20arranged%20my%20windows%3F%0D%0A%0D%0AWhich%20step%20took%20the%20most%20effort%2C%20and%20how%20often%20do%20I%20do%20it%3F%0D%0A">Suggest a feature</a></p>
         <p>The links open an editable email draft. Leave out private documents, window titles and account details. If you don’t use a mail app, write to <a href="mailto:jiangzp.cs@icloud.com">jiangzp.cs@icloud.com</a>.</p>
-        <p>You can also <a href="https://github.com/jiangzp/grid-site/issues">give public feedback on GitHub</a>. Check for an existing report first, then describe how to reproduce the problem or which steps you’d like to save.</p>
+        <p>You can also <a href="https://github.com/jiangzp/grid-site/issues">check existing issues</a> or <a href="https://github.com/jiangzp/grid-site/issues/new/choose">start a report on GitHub</a>. Reports are public. Leave out private details.</p>
       </section>
     </div>
   </main>
