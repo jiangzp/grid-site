@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>如何用 Grid 在 Mac 上排列三個視窗</title>
+  <meta name="description" content="文稿佔螢幕左側三分之二，照片和筆記放在右側，上下排列。跟著圖解，試試用 Grid 的 3 × 2 格線安排三個視窗。">
+  <meta name="theme-color" content="#f9faf7">
+  <link rel="canonical" href="https://grid.zpj.io/zh-Hant/mac-three-windows.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://grid.zpj.io/mac-three-windows.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://grid.zpj.io/zh-Hant/mac-three-windows.html">
+  <link rel="alternate" hreflang="en" href="https://grid.zpj.io/en/mac-three-windows.html">
+  <link rel="alternate" hreflang="ja" href="https://grid.zpj.io/ja/mac-three-windows.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="如何用 Grid 在 Mac 上排列三個視窗">
+  <meta property="og:description" content="文稿佔螢幕左側三分之二，照片和筆記放在右側，上下排列。跟著圖解，試試用 Grid 的 3 × 2 格線安排三個視窗。">
+  <meta property="og:url" content="https://grid.zpj.io/zh-Hant/mac-three-windows.html">
+  <meta property="og:image" content="https://grid.zpj.io/assets/grid-preview-zh-Hant.jpg">
+  <link rel="icon" href="../assets/grid.png" type="image/png">
+  <link rel="stylesheet" href="../site.css?v=105">
+  <link rel="stylesheet" href="../guide.css?v=2">
+  <script src="../site.js?v=105" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到主要內容</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="./" aria-label="Grid 首頁"><img src="../assets/grid.png" alt="" width="40" height="40">Grid</a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <a href="support.html">使用說明</a>
+      <details class="language">
+        <summary aria-label="網站語言 · 繁體中文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>繁體中文<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg></summary>
+        <div class="language-list">
+          <a href="../mac-three-windows.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+          <span lang="zh-Hant" aria-current="true">繁體中文</span>
+          <a href="../en/mac-three-windows.html" hreflang="en" lang="en">English</a>
+          <a href="../ja/mac-three-windows.html" hreflang="ja" lang="ja">日本語</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container">
+  <article class="guide">
+    <header class="intro">
+      <p class="eyebrow">Grid 使用範例　/　3 × 2 格線</p>
+      <h1>Mac 上怎麼排三個視窗？</h1>
+      <p>文稿佔左邊三分之二，照片和筆記放在右邊，上下排列。用 Grid 內建的六格面板，依序放好三個視窗。</p>
+    </header>
+    <figure class="example">
+      <div class="scene" role="img" aria-label="文稿佔左邊四格，照片在右上格，筆記在右下格。">
+        <div class="pane paper">
+          <div class="bar">旅行手記</div>
+          <div class="page">
+            <small>山野隨筆　/　九月</small>
+            <b>湖畔的早晨</b>
+            <p>清早，山谷裡還有一層薄霧。沿著溪水走，樹影盡頭，湖面慢慢亮了起來。</p>
+            <div class="lines"></div>
+            <p class="quote">風停了，才看清水裡的山。</p>
+          </div>
+        </div>
+        <div class="pane picture">
+          <div class="bar">湖與山.jpg</div>
+          <img src="../assets/alpine-lake.jpg" alt="" width="960" height="600">
+        </div>
+        <div class="pane notes">
+          <div class="bar">筆記</div>
+          <div class="memo"><b>明天記得帶</b><span>地圖</span><span>水壺</span><span>望遠鏡</span></div>
+        </div>
+      </div>
+      <figcaption>點選步驟，圖中會標示對應的視窗和格子。這張示意圖不會移動桌面上的視窗。</figcaption>
+    </figure>
+    <fieldset class="steps">
+      <legend class="sr-only">選取步驟，查看對應的視窗</legend>
+      <label class="choice">
+        <input type="radio" id="part1" name="window" value="1" checked>
+        <span class="mini" aria-hidden="true"></span>
+        <span><strong>1. 文稿佔左邊兩欄</strong><span>點選文稿視窗，按住 ⌥⌘。在 3 × 2 格線上，從左上格拖到中下格。先放開滑鼠，再放開按鍵。</span></span>
+      </label>
+      <label class="choice">
+        <input type="radio" id="part2" name="window" value="2">
+        <span class="mini" aria-hidden="true"></span>
+        <span><strong>2. 照片放在右上角</strong><span>點選照片視窗，再次按住 ⌥⌘，在同一組格線上按一下右上格。</span></span>
+      </label>
+      <label class="choice">
+        <input type="radio" id="part3" name="window" value="3">
+        <span class="mini" aria-hidden="true"></span>
+        <span><strong>3. 筆記放在右下角</strong><span>點選筆記視窗，按住 ⌥⌘，再按一下右下格。現在就能同時看到三個視窗了。</span></span>
+      </label>
+    </fieldset>
+  </article>
+  <section class="follow">
+    <div>
+      <h2>想把視窗放回原位？</h2>
+      <p>選取要還原的視窗，打開面板，按一下右上角的「<span lang="zh-Hans">还原</span>」箭頭。要還原其他視窗，就分別再做一次。結束 Grid 後，還原記錄會清除。</p>
+    </div>
+    <div>
+      <h2>右邊的視窗放不下？</h2>
+      <p>有些 App 會限制視窗的最小尺寸。試試更寬的區域，或只讓兩個視窗並排。你也可以先到首頁練習拖曳選取多格。</p>
+      <p><a href="./#demo-title">試試拖曳選取</a> · <a href="support.html#first-layout">讓兩個視窗並排</a></p>
+    </div>
+  </section>
+  <div class="guide-actions">
+    <a class="action" href="support.html#start">免費安裝 Grid <span aria-hidden="true">→</span></a>
+    <a href="support.html#shortcut">查看目前的快速鍵</a>
+    <a href="support.html#feedback">分享你的排法</a>
+  </div>
+  <p class="interface-language">Grid 需要 macOS 13 或以上版本。App 目前僅提供簡體中文介面。</p>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p class="credits">Grid · 蔣志平</p>
+    <nav class="footer-nav" aria-label="頁尾導覽">
+      <a href="support.html">使用說明</a><a href="support.html#feedback">意見回饋</a><a href="privacy.html">隱私權政策</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

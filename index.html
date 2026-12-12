@@ -8,7 +8,9 @@
   <meta name="theme-color" content="#fbfcff">
   <link rel="canonical" href="https://grid.zpj.io/">
   <link rel="alternate" hreflang="zh-Hans" href="https://grid.zpj.io/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://grid.zpj.io/zh-Hant/">
   <link rel="alternate" hreflang="en" href="https://grid.zpj.io/en/">
+  <link rel="alternate" hreflang="ja" href="https://grid.zpj.io/ja/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Grid · 窗口布局｜一边写，一边看。">
   <meta property="og:description" content="Grid 是一款 Mac 分屏工具。按住快捷键，在鼠标旁的网格上拖过几格，窗口就位。试试三分之二，或存下自己喜欢的布局。">
@@ -19,9 +21,9 @@
   <meta property="og:image:alt" content="Grid 把湖景照片和随笔并排放好。">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/grid.png" type="image/png">
-  <link rel="stylesheet" href="site.css?v=102">
-  <link rel="stylesheet" href="home.css?v=4">
-  <script src="site.js?v=104" defer></script>
+  <link rel="stylesheet" href="site.css?v=105">
+  <link rel="stylesheet" href="home.css?v=5">
+  <script src="site.js?v=105" defer></script>
 </head>
 <body class="home">
 <a href="#main" class="skip">跳到正文</a>
@@ -30,7 +32,15 @@
     <a class="brand" href="./" aria-label="Grid 首页"><img src="assets/grid.png" alt="" width="40" height="40">Grid</a>
     <nav class="site-nav" aria-label="主导航">
       <a href="support.html">使用帮助</a>
-      <a class="lang" href="en/" hreflang="en" lang="en">English</a>
+      <details class="language">
+        <summary aria-label="网站语言 · 简体中文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>简体中文<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg></summary>
+        <div class="language-list">
+          <span lang="zh-Hans" aria-current="true">简体中文</span>
+          <a href="zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+          <a href="en/" hreflang="en" lang="en">English</a>
+          <a href="ja/" hreflang="ja" lang="ja">日本語</a>
+        </div>
+      </details>
     </nav>
   </div>
 </header>
@@ -115,7 +125,7 @@
         <a class="action" href="https://grid.zpj.io/downloads/Grid-1.0.1-macOS.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>免费下载 Grid</a>
         <a class="guide-link" href="support.html#start">安装指南<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
       </div>
-      <p class="availability"><span>Grid 1.0.1 &nbsp;·&nbsp; macOS 13+</span> <span>&nbsp;·&nbsp; 已通过 Apple 公证</span> <span>&nbsp;·&nbsp; <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/c87553d920c0277694d06b1a95b02d161ea19d57/downloads/Grid-1.0.1-macOS.zip">备用下载</a></span></p>
+      <p class="availability"><span>Grid 1.0.1 &nbsp;·&nbsp; macOS 13+</span> <span>已通过 Apple 公证</span> <span><a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/c87553d920c0277694d06b1a95b02d161ea19d57/downloads/Grid-1.0.1-macOS.zip">备用下载</a></span></p>
     </div>
   </section>
   <section class="features container" aria-label="在 Mac 上使用 Grid">

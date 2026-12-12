@@ -31,7 +31,55 @@ button { font: inherit; }
 .brand img { width: 40px; height: 40px; margin-left: -3px; }
 .site-nav, .footer-nav { display: flex; align-items: center; gap: clamp(15px, 2.5vw, 34px); }
 .site-nav a, .footer-nav a { text-decoration: none; font-weight: 520; font-size: 14px; padding-block: 10px; }
-.site-nav .lang { padding-left: clamp(12px, 2.3vw, 32px); border-left: 1px solid var(--line); line-height: 1; }
+.language { position:relative;z-index:5; }
+.language summary {
+  display:flex;
+  list-style:none;
+  align-items:center;
+  gap:6px;
+  cursor:pointer;
+  min-height:42px;
+  font-size:14px;
+  font-weight:520;
+  white-space:nowrap;
+}
+.language summary::-webkit-details-marker { display:none; }
+.site-nav .language summary svg { width:17px;height:17px; }
+.site-nav .language summary svg:last-child { width:11px;height:11px; }
+.language[open] summary svg:last-child { transform:rotate(180deg); }
+.language summary:hover, .language[open] summary { color:var(--accent); }
+.language-list {
+  background:white;
+  color:var(--ink);
+  position:absolute;
+  top:100%;
+  right:-8px;
+  min-width:162px;
+  padding:6px;
+  border:1px solid var(--line);
+  border-radius:15px;
+  box-shadow:0 4px 12px -3px #1a43621e,0 18px 37px -10px #17395a2f;
+}
+.language-list :is(a,span) {
+  display:flex;
+  gap:18px;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px 13px;
+  min-height:39px;
+  font-size:14px;
+  border-radius:9px;
+  white-space:nowrap;
+}
+.language-list span { color:var(--accent);font-weight:590; }
+.language-list span::after { content:"";width:4px;height:9px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg) translate(-1px,-1px); }
+.language-list a:is(:hover,:focus-visible) { background:#eaf4ff; }
+@media (max-width:365px) {
+  .site-header .container {gap:9px;}
+  .site-nav {gap:12px;}
+  .site-nav > a, .language summary {font-size:13px;}
+  .language summary {gap:4px;}
+}
 .site-nav [aria-current=page], .footer-nav a:hover, .site-nav a:hover, .guide-link:hover { text-decoration: underline; }
 .eyebrow { color: var(--accent); font-size: .875rem; font-weight: 650; margin-bottom: 1.1rem; }
 h1, h2, h3 { font-weight: 640; }
@@ -63,8 +111,7 @@ kbd { font: 630 1.1em/1 -apple-system, BlinkMacSystemFont, sans-serif; white-spa
   .brand { font-size: 25px; }
   .brand img { width: 34px; height: 34px; }
   .eyebrow { margin-bottom: .65rem; }
-  .document { grid-template-columns: 1fr; }
-  .document { gap: 32px; }
+  .document { grid-template-columns:1fr; gap:32px; }
 }
 @media (max-width: 480px), (min-width: 751px) and (max-width: 930px) {
   .site-footer .container { flex-wrap: wrap; gap: 2px 12px; padding-block: 14px; }
