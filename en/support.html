@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support · Grid</title>
-  <meta name="description" content="Install or update Grid, allow Accessibility access, and move your first window.">
+  <meta name="description" content="Install or update Grid, manage its permissions, and move your first window.">
   <meta name="theme-color" content="#f9faf7">
   <link rel="canonical" href="https://grid.zpj.io/en/support.html">
   <link rel="alternate" hreflang="zh-Hans" href="https://grid.zpj.io/support.html">
   <link rel="alternate" hreflang="en" href="https://grid.zpj.io/en/support.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Support · Grid">
-  <meta property="og:description" content="Install or update Grid, allow Accessibility access, and move your first window.">
+  <meta property="og:description" content="Install or update Grid, manage its permissions, and move your first window.">
   <meta property="og:url" content="https://grid.zpj.io/en/support.html">
   <meta property="og:image" content="https://grid.zpj.io/assets/palette.png">
   <link rel="icon" href="../assets/grid.png" type="image/png">
@@ -38,8 +38,9 @@
         <ol>
           <li><a href="https://grid.zpj.io/downloads/Grid-1.0-macOS.zip" download>Download Grid 1.0</a> (ZIP, 1.6 MB). If your browser hasn’t unzipped the file, double-click it.</li>
           <li>Drag Grid into Applications, then open it from there.</li>
-          <li>In 通用 (General), click 前往授权… (Grant Access). Turn on Grid in System Settings → Privacy &amp; Security → Accessibility so it can move other apps’ windows.</li>
+          <li>In Grid’s 通用 (General) tab, click 前往授权… (Grant Access). Follow the prompts to let Grid move windows. If you see Choose Apps, select only the apps whose windows you want Grid to arrange.</li>
         </ol>
+        <p>No prompt? <a href="#access">Find the permission in System Settings</a>.</p>
       </section>
       <section>
         <h2>Try a split view</h2>
@@ -48,13 +49,18 @@
       </section>
       <section>
         <h2>How do I update Grid?</h2>
-        <p>Right-click the grid icon in the menu bar and quit the old version. Drag the new app into Applications and choose Replace if prompted. Reopen Grid and allow Accessibility access again if asked.</p>
+        <p>Right-click the grid icon in the menu bar and quit the old version. Drag the new app into Applications and choose Replace if prompted. Reopen Grid. If macOS asks for permission again, follow the prompts.</p>
       </section>
       <section><h2>Can I use just the mouse?</h2><p>By default, click the grid icon in the menu bar to open the palette. You can also right-click it and choose 显示布局面板 (Show Layout Palette).</p></section>
       <section><h2>How do I put a window back?</h2><p>With that window active, open the palette and click the Restore arrow at the top right. Grid returns the window to its size and position at the start of this sequence of moves. After a restore, Grid remembers a new starting position the next time you arrange that window. Quitting Grid clears the history.</p></section>
       <section><h2>Can I choose which layouts appear?</h2><p>Right-click the menu bar icon and choose 编辑布局… (Edit Layouts). Choose a position to show or hide it in the palette, or add a grid with the rows and columns you need. Click 保存布局 (Save Layouts), then reopen the palette.</p></section>
       <section><h2>Why won’t a window fit?</h2><p>Leave macOS full-screen mode first. Some apps require a minimum size or use fixed-size windows. Try a larger area, such as a half instead of a quarter.</p></section>
-      <section><h2>How do I turn off Accessibility access?</h2><p>Turn off Grid in System Settings → Privacy & Security → Accessibility. Grid will then be unable to move other apps’ windows.</p></section>
+      <section id="access">
+        <h2>How do I grant or revoke access?</h2>
+        <p>Open System Settings → Privacy &amp; Security → Device Control and Data Access. Turn on Grid in the list. On earlier systems, look under Privacy &amp; Security → Accessibility.</p>
+        <p>If you see System &amp; App Protection Override, follow the prompts to choose which apps Grid can access.</p>
+        <p>To revoke access, turn off or remove Grid in the same settings. Grid will no longer be able to move other apps’ windows.</p>
+      </section>
     </div>
   </main>
 <footer class="site-footer">
