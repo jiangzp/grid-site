@@ -6,9 +6,9 @@
 
 Hold **⌥⌘** and drag across the first two tiles of the three-column grid to give your active window the left two thirds of the screen. You can also open the panel from the menu bar. [Try it in your browser](https://grid.zpj.io/en/#demo-title).
 
-Grid 1.2 支持 macOS 13 及以上版本，适用于 Intel 和 Apple 芯片。右键点菜单栏图标，可以选择简体中文、繁體中文、English 或日本語。内置窗口助手随 Grid 启动和退出。[免费下载安装](https://grid.zpj.io/support.html#start)，替换同名应用前请先核对来源。
+Grid 1.2.1 支持 macOS 13 及以上版本，适用于 Intel 和 Apple 芯片。右键点菜单栏图标，可以选择简体中文、繁體中文、English 或日本語。内置窗口助手随 Grid 启动和退出。[免费下载安装](https://grid.zpj.io/support.html#start)，替换同名应用前请先核对来源。
 
-Grid 1.2 runs on Intel and Apple silicon Macs with macOS 13 or later. Right-click the menu bar icon to choose English, Simplified Chinese, Traditional Chinese or Japanese. Its built-in window helper quits with Grid. [Download Grid for free](https://grid.zpj.io/en/support.html#start). Check the source before replacing another app named Grid.
+Grid 1.2.1 runs on Intel and Apple silicon Macs with macOS 13 or later. Right-click the menu bar icon to choose English, Simplified Chinese, Traditional Chinese or Japanese. Its built-in window helper quits with Grid. [Download Grid for free](https://grid.zpj.io/en/support.html#start). Check the source before replacing another app named Grid.
 
 在笔记本上保留左右分屏，把更细的网格留给大屏。Grid 会记住每块屏幕的选择。[为不同显示器选择网格](https://grid.zpj.io/support.html#displays)
 

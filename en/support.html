@@ -17,7 +17,7 @@
   <meta property="og:url" content="https://grid.zpj.io/en/support.html">
   <meta property="og:image" content="https://grid.zpj.io/assets/grid-preview-en.jpg">
   <link rel="icon" href="../assets/grid.png" type="image/png">
-  <link rel="stylesheet" href="../site.css?v=106">
+  <link rel="stylesheet" href="../site.css?v=108">
   <script src="../site.js?v=106" defer></script>
 </head>
 <body>
@@ -45,14 +45,14 @@
     <div class="prose">
       <section id="start">
         <h2>Install Grid</h2>
-        <p>Slow download? Get the same ZIP from the <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/49ab882eba4066c00aa16a9232db2fa5c0d2eb1f/downloads/Grid-1.2-macOS.zip">GitHub mirror</a>.</p>
+        <p>Slow download? Get the same ZIP from the <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/3a2aaacbf20f9fde0c87fefc7c726507b2aa573b/downloads/Grid-1.2.1-macOS.zip">GitHub mirror</a>.</p>
         <ol>
-          <li><a href="https://grid.zpj.io/downloads/Grid-1.2-macOS.zip" download>Download Grid 1.2</a> (ZIP, 1.8 MB). If your browser hasn’t unzipped the file, double-click it.</li>
+          <li><a href="https://grid.zpj.io/downloads/Grid-1.2.1-macOS.zip" download>Download Grid 1.2.1</a> (ZIP, 1.9 MB). If your browser hasn’t unzipped the file, double-click it.</li>
           <li>Drag Grid into Applications and open it. If a Grid app already exists, <a href="#update">check its source first</a>.</li>
           <li>In General, click Allow access… and follow the prompts. If you can choose apps, select only those whose windows you want Grid to arrange.</li>
           <li>Look for the green check beside “Grid can arrange windows”. Use Manage access… only if you want to review or change your permissions.</li>
         </ol>
-        <details><summary>Check the ZIP’s SHA-256</summary><code>47500858acd61d1e50160b950df3d647b33a03f14558e57a2256105aeaca0796</code></details>
+        <details><summary>Check the ZIP’s SHA-256</summary><code>dce8c84d2dd8d0e6e8f740688c23295e56bbcd3681fbb0f464741321e9cde993</code></details>
         <p>No prompt, or still unable to move windows? <a href="#access">Check window control access</a>.</p>
       </section>
       <section id="first-layout">
@@ -69,15 +69,15 @@
         </details>
       </section>
       <section id="update">
-        <h2>How do I update to 1.2?</h2>
+        <h2>How do I update to 1.2.1?</h2>
         <p>Only replace an app you downloaded from <strong>grid.zpj.io</strong>. Other developers also make apps named Grid. If you’re unsure, cancel the replacement.</p>
         <p>Save any layout edits. Right-click the grid in the menu bar and choose Quit Grid. Drag the new copy to Applications, replace the old one, then reopen Grid. Confirm access if macOS asks.</p>
-        <p>Grid 1.2 keeps your layouts and shortcut. You can now <a href="#displays">choose grids for each display</a>. Until you do, all your grids stay available on every screen.</p>
+        <p>Your layouts, shortcut and <a href="#displays">grids for each display</a> stay in place. You can now add a layout with the + next to any grid.</p>
       </section>
       <section id="language"><h2>How do I switch languages?</h2><p>Right-click the grid in the menu bar and open Language. Choose English, 简体中文, 繁體中文 or 日本語. Choose System Default to follow your Mac. Your saved layout names stay as they are.</p></section>
       <section><h2>Can I use just the mouse?</h2><p>Click the grid in the menu bar to pick a position. To see the menu first, open General and select Menu under “Click the menu bar icon to open”. Right-clicking always opens the menu. Choose Show Layout Panel to place a window.</p></section>
       <section><h2>How do I put a window back?</h2><p>With that window active, open the panel and click the Restore arrow at the top right. Grid returns the window to its size and position at the start of this sequence of moves. After a restore, Grid remembers a new starting position the next time you arrange that window. Quitting Grid clears the history.</p></section>
-      <section><h2>Can I choose which layouts appear?</h2><p>Right-click the menu bar icon and choose “Edit Layouts…” to select a position. Turn Show in Panel on or off, or click “Add Grid…” to set the rows and columns. Click Save Layouts and reopen the panel.</p></section>
+      <section><h2>How do I save a new window position?</h2><p>Right-click the menu bar icon and choose “Edit Layouts…”. Click the + next to a grid on the left. Name the new position, drag across the tiles on the right, then click Save Layouts.</p><p>For a different number of rows or columns, click “Add Grid…”. To hide a position, select it, turn off Show in Panel and save.</p></section>
       <section id="displays">
         <h2>Choose which grids appear on each display</h2>
         <ol>
@@ -85,7 +85,8 @@
           <li>Under “Show on”, select your large monitor, deselect your laptop’s built-in display and click Save Layouts.</li>
           <li>Move a window to the large monitor and open the panel to see the 6 × 2 grid. If the window spans two displays, Grid uses the one showing more of the window.</li>
         </ol>
-        <p>You can still edit a disconnected display. “New displays connected later” is selected by default. Deselect it to hide this grid on new displays. Your choices for the displays already listed stay the same.</p>
+        <p>If two displays have the same name, check their connection status and resolution. PPI is an estimate of pixels per inch. Grid shows N/A if it can’t determine the screen’s physical size. You can still see the last known details and change settings while a display is disconnected.</p>
+        <p>“Enable this group on new displays by default” only applies to displays you connect for the first time. It leaves your existing choices alone.</p>
       </section>
       <section><h2>Why won’t a window fit?</h2><p>Leave macOS full-screen mode first. Some apps require a minimum size or use fixed-size windows. Try a larger area, such as a half instead of a quarter.</p></section>
       <section id="access">

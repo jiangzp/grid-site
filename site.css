@@ -103,6 +103,7 @@ kbd { font: 630 1.1em/1 -apple-system, BlinkMacSystemFont, sans-serif; white-spa
 .prose details { color: var(--muted); margin-block: .7rem; }
 .prose summary { cursor: pointer; color: var(--accent); }
 .prose code { display: block; margin-top: 6px; overflow-wrap: anywhere; user-select: all; font-size: 15px; }
+.document .prose :is(ol, p) + p { margin-top: .65rem; }
 .prose ol { margin: .6rem 0 0; padding-left: 1.3em; }
 .prose li + li { margin-top: .35rem; }
 .prose a { color: var(--accent); }
