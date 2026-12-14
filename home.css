@@ -57,7 +57,8 @@
 
 
 .get-grid { text-align:center; }
-.availability a { color:inherit; }
+.availability a { color:#185dbb; display:inline-block; padding-block:6px; margin-block:-6px; }
+.closing .availability { font-size:14px; }
 .install,.more { width:min(90%,42rem);margin-inline:auto;text-align:left;color:var(--muted);font-size:15px;line-height:1.75;overflow-wrap:anywhere;scroll-margin-bottom:18px; }
 .install {margin-top:22px;padding:18px clamp(15px,3vw,30px);background:#f8faff;border:1px solid #e8eef7;border-radius:20px;}
 .install ol {margin:0;padding-left:1.4em;}
@@ -393,13 +394,15 @@
   .home .action {font-size:15px;min-height:45px;padding:10px 17px;}
   .home .guide-link[aria-controls] {font-size:14px;gap:1px;}
   .availability {font-size:12px;margin-top:10px;max-width:94%;}
+  .availability span:last-child {display:block;margin-top:4px;}
+  .availability span:last-child::before {content:none;}
   .home .features {width:min(480px,88%);}
   .feature, .feature:nth-child(even) {grid-template-columns:1fr;padding-block:38px;gap:22px;}
   .feature:nth-child(even) .words {order:0;}
   .feature .words {max-width:none;}
   .feature h2 br {display:none;}
 }
-@media (max-width:450px) {
+@media (max-width:380px) {
   .availability span:first-child {display:block;}
   .availability span:nth-child(2)::before {content:none;}
 }
