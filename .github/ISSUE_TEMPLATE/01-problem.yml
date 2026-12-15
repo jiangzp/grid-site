@@ -10,7 +10,7 @@ body:
     id: environment
     attributes:
       label: 版本与环境 / Versions and setup
-      description: Grid 和 macOS 版本、涉及的应用、显示器数量。知道多少写多少。 / Grid and macOS versions, affected app and display count, if known.
+      description: Grid 和 macOS 版本、下载来源（仅网站或商店名称）、涉及的应用和显示器数量。知道多少写多少。 / If known, include Grid and macOS versions, where you got Grid (site or store name only), the affected app and display count.
   - type: textarea
     id: reproduction
     attributes:
