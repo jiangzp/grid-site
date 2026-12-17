@@ -48,9 +48,9 @@
         <p>Slow download? Get the same ZIP from the <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/a815de73eeb8a5b30ded497bfb5be6812e14e4c5/downloads/Grid-1.2.2-macOS.zip">GitHub mirror</a>.</p>
         <ol>
           <li><a href="https://grid.zpj.io/downloads/Grid-1.2.2-macOS.zip" download>Download Grid 1.2.2</a> (ZIP, 1.9 MB). If your browser hasn’t unzipped the file, double-click it.</li>
-          <li>Drag Grid into Applications and open it. If a Grid app already exists, <a href="#update">check its source first</a>.</li>
-          <li>In General, click Allow access… and follow the prompts. If you can choose apps, select only those whose windows you want Grid to arrange.</li>
-          <li>Look for the green check beside “Grid can arrange windows”. Use Manage access… only if you want to review or change your permissions.</li>
+          <li>Drag Grid to Applications. If there’s already an app named Grid, <a href="#update">check its source</a> before replacing it.</li>
+          <li>Open Grid. If General isn’t open, right-click the grid in the menu bar and choose Settings… → General. A green check next to “Grid can arrange windows” means you’re ready.</li>
+          <li>If you see “Allow access…”, click it and follow the prompts. If you can choose apps, select only those whose windows you want Grid to arrange. Use “Manage access…” to review or change permissions later.</li>
         </ol>
         <details><summary>Check the ZIP’s SHA-256</summary><code>56fcc1669d0807aba61f60d2a7a7a93a6361d76f4ccc6f8a922c4e980b7f25fc</code></details>
         <p>No prompt, or still unable to move windows? <a href="#access">Check window control access</a>.</p>
@@ -70,7 +70,7 @@
       </section>
       <section id="update">
         <h2>How do I update to 1.2.2?</h2>
-        <p>Only replace an app you downloaded from <strong>grid.zpj.io</strong>. Other developers also make apps named Grid. If you’re unsure, cancel the replacement.</p>
+        <p>Other developers also make apps named Grid. Only replace a copy you downloaded from <strong>grid.zpj.io</strong> or the GitHub mirror linked on this site. If you’re unsure, cancel the replacement.</p>
         <p>Save any layout edits. Right-click the grid in the menu bar and choose Quit Grid. Drag the new copy to Applications, replace the old one, then reopen Grid. Confirm access if macOS asks.</p>
         <p>Your layouts, shortcut and <a href="#displays">grids for each display</a> stay in place. To edit your grids after updating, open “Settings…” from the menu bar and click Layouts. You’ll find Language and Help &amp; Feedback in General.</p>
       </section>
@@ -98,7 +98,7 @@
         </ul>
         <details id="access-help">
           <summary>Access is on but windows still won’t move?</summary>
-          <p>Already turned access on? Switch back to General. If you see “Window control is unavailable”, click Check again. If the prompt persists, confirm the copy in Applications came from this site, then quit and reopen it.</p>
+          <p>Go back to General. If you see “Window control is unavailable”, click “Check again”. If the message stays on screen, make sure your copy of Grid came from this site or its GitHub mirror. Then quit Grid and reopen it from Applications.</p>
           <ol>
             <li><strong>Only one app is affected.</strong> Exit full screen and try dragging the window yourself. On macOS 27.3 or later, open System &amp; App Protection Override. Click the Info button (i) next to Grid and check that the app is selected. Try a larger area in case the window has a minimum size.</li>
             <li><strong>No windows move.</strong> Select a resizable window, open the panel from the menu bar and choose Left Half. If it moves, <a href="#shortcut">check your shortcut</a>. Check the source of any app named Grid before granting access.</li>

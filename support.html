@@ -48,9 +48,9 @@
         <p>下载慢？可从 <a class="mirror" href="https://raw.githubusercontent.com/jiangzp/grid-site/a815de73eeb8a5b30ded497bfb5be6812e14e4c5/downloads/Grid-1.2.2-macOS.zip">GitHub 备用地址下载</a>。</p>
         <ol>
           <li><a href="https://grid.zpj.io/downloads/Grid-1.2.2-macOS.zip" download>下载 Grid 1.2.2</a>（ZIP，1.9 MB）。如果下载后仍是压缩包，双击解压。</li>
-          <li>把 Grid 拖到「应用程序」里并打开。若提示同名应用已存在，先<a href="#update">确认来源</a>。</li>
-          <li>在「通用」里点「前往授权…」，按系统提示允许 Grid 调整窗口。若能选取应用，只勾选需要整理窗口的应用。</li>
-          <li>看到绿色对勾和「已允许 Grid 调整窗口」就完成了。「管理权限…」供以后查看或更改权限。</li>
+          <li>把 Grid 拖进「应用程序」。如果已有同名应用，替换前请先<a href="#update">确认来源</a>。</li>
+          <li>打开 Grid。若没看到「通用」，右键点菜单栏的网格图标，选「设置…」→「通用」。看到绿色对勾和「已允许 Grid 调整窗口」即可分屏。</li>
+          <li>若显示「前往授权…」，点它并按提示操作。若能选取应用，只勾选需要整理窗口的应用。以后可以点「管理权限…」查看或更改权限。</li>
         </ol>
         <details><summary>核对安装包的 SHA-256</summary><code>56fcc1669d0807aba61f60d2a7a7a93a6361d76f4ccc6f8a922c4e980b7f25fc</code></details>
         <p>没有看到提示，或已授权仍不能移动？<a href="#access">检查窗口控制权限</a>。</p>
@@ -70,7 +70,7 @@
       </section>
       <section id="update">
         <h2>怎样升级到 1.2.2？</h2>
-        <p>只有旧版也来自 <strong>grid.zpj.io</strong> 才选「替换」。其他开发者也有名为 Grid 的应用。来源不确定时，请先取消替换。</p>
+        <p>其他开发者也有名为 Grid 的应用。只有旧版来自 <strong>grid.zpj.io</strong> 或本站提供的 GitHub 备用链接时，才选「替换」。不确定来源就先取消。</p>
         <p>先保存正在编辑的布局，右键点菜单栏的网格图标，选「退出 Grid」。把新版拖到「应用程序」并替换旧版，再打开 Grid。按 macOS 的提示确认权限。</p>
         <p>升级会保留你的布局、快捷键和<a href="#displays">每块屏幕的网格选择</a>。升级后，从菜单栏打开「设置…」，在窗口顶部点「布局编辑」。「语言 / Language」和「使用帮助与反馈」都在「通用」里。</p>
       </section>
@@ -98,7 +98,7 @@
         </ul>
         <details id="access-help">
           <summary>已经开启，窗口还是不动？</summary>
-          <p>系统已经开启，Grid 还在提示？先切回「通用」。如果看到「暂时无法调整窗口」，点一次「重新检查」。请先核实正在运行的 Grid 来自本站且放在「应用程序」里，再考虑退出重开。</p>
+          <p>回到「通用」。如果看到「暂时无法调整窗口」，点一次「重新检查」。若提示仍在，确认正在运行的 Grid 是从本站或本站提供的 GitHub 备用链接下载的，然后退出 Grid，从「应用程序」重新打开。</p>
           <ol>
             <li><strong>只有一个应用受影响。</strong>退出全屏，试试用鼠标拖动窗口。在 macOS 27.3 及以上版本，打开「系统与 App 保护覆盖」，点 Grid 旁的信息按钮 (i)，检查是否已选中这个应用。若窗口有最小尺寸限制，试试更大的区域。</li>
             <li><strong>所有应用都受影响。</strong>选一个能手动调整大小的普通窗口，从菜单栏打开面板，点「左半屏」。若能移动，请<a href="#shortcut">检查快捷键</a>。未确认来源时，不要给同名应用授权。</li>
