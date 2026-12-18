@@ -2,9 +2,9 @@
 
 [简体中文](https://grid.zpj.io/) · [繁體中文](https://grid.zpj.io/zh-Hant/) · [English](https://grid.zpj.io/en/) · [日本語](https://grid.zpj.io/ja/)
 
-在 Mac 上按住 **⌥⌘**，从鼠标旁三列网格的左格拖到中格，当前窗口就能占左边三分之二。也可以点菜单栏图标打开面板。[在网页里试一下](https://grid.zpj.io/#demo-title)。
+在 Mac 上按住 **⌥⌘**，在鼠标旁的 **3 × 1** 网格里从左格拖到中格，当前窗口就占左边三分之二。也可以点菜单栏图标打开面板。[在网页里试一下](https://grid.zpj.io/#demo-title)。
 
-Hold **⌥⌘** and drag across the first two tiles of the three-column grid to give your active window the left two thirds of the screen. You can also open the panel from the menu bar. [Try it in your browser](https://grid.zpj.io/en/#demo-title).
+Hold **⌥⌘** and drag from the left tile to the middle tile in the **3 × 1** grid. Your window fills the left two thirds of the screen. You can also open the panel from the menu bar. [Try it in your browser](https://grid.zpj.io/en/#demo-title).
 
 Grid 1.2.2 支持 macOS 13 及以上版本，适用于 Intel 和 Apple 芯片。右键点菜单栏图标，选「设置…」，在「通用」里切换简体中文、繁體中文、English 或日本語。内置窗口助手随 Grid 启动和退出。[免费下载安装](https://grid.zpj.io/support.html#start)，替换同名应用前请先核对来源。
 
